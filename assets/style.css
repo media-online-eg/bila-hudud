@@ -42,8 +42,8 @@ a:hover{text-decoration:underline}
 .site-head{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .head-in{display:flex;align-items:center;gap:16px;padding:12px 20px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none!important}
-.brand .mark{width:50px;height:50px;flex:0 0 50px;display:grid;place-items:center}
-.brand .mark img{width:46px;height:46px;display:block}
+.brand .mark{width:56px;height:56px;flex:0 0 56px;display:grid;place-items:center}
+.brand .mark img{width:54px;height:54px;display:block;border-radius:50%}
 .brand .t1{display:block;font-weight:800;font-size:1.22rem;line-height:1.35}
 .brand .t2{display:block;font-size:.82rem;color:var(--muted);font-weight:600;line-height:1.4}
 .head-actions{display:flex;gap:10px;margin-inline-start:auto;align-items:center}
@@ -312,3 +312,18 @@ details p{margin:10px 0 0;color:var(--muted)}
   .nav-tile .more{margin:0;font-size:.85rem;white-space:nowrap}
   .nav-tile .more::after{content:""}
 }
+
+/* بانر الرئيسية */
+.hero-banner{background:#0b1a3c;line-height:0}
+.hero-banner img{width:100%;height:auto;display:block;max-height:460px;object-fit:cover;object-position:center 42%}
+@media (max-width:720px){.hero-banner img{max-height:none}}
+/* الشعار في الفوتر */
+.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.foot-brand img{border-radius:50%;box-shadow:0 0 0 2px rgba(242,214,138,.35)}
+.foot-brand h3{margin:0}
+
+/* هيرو الرئيسية بعد بانر الهوية */
+.hero-plain{padding:40px 0 46px}
+.hero-plain h1{font-size:1.95rem;margin-bottom:10px}
+.hero-plain .lead{max-width:70ch;font-size:1.06rem}
+.hero-plain .hero-actions{margin:18px 0 14px}
