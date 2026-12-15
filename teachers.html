@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>للمعلمين — منصة تعليمية بلا حدود</title>
+<meta name="description" content="أداة تحويل درجات إكسل إلى كشف جاهز للطباعة، وأفكار تقييم سريعة ومصادر رسمية للمعلم.">
+<meta name="theme-color" content="#0e6b5e">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى الرئيسي</a>
+
+<div class="strip">
+  <div class="wrap">
+    <span><i>●</i> مجانية بالكامل</span>
+    <span><i>●</i> بدون تسجيل ولا بيانات شخصية</span>
+    <span><i>●</i> تعمل على الموبايل والتابلت</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path d="M14 44V26a3 3 0 0 1 3-3h11a4 4 0 0 1 4 4v20a4 4 0 0 0-4-4H14z" fill="#fbf1de"/>
+          <path d="M50 44V26a3 3 0 0 0-3-3H36a4 4 0 0 0-4 4v20a4 4 0 0 1 4-4h14z" fill="#fff"/>
+          <circle cx="32" cy="20" r="4" fill="#a9711a"/>
+        </svg>
+      </span>
+      <span class="bt">
+        <span class="t1">منصة تعليمية بلا حدود</span>
+        <span class="t2">تعلّم لكل فئة، مجانًا وبدون تسجيل</span>
+      </span>
+    </a>
+    <div class="head-actions">
+      <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel">
+        <span aria-hidden="true">◍</span> الوصول الشامل
+      </button>
+      <button class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="siteNav">القائمة</button>
+    </div>
+    <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="students.html">للطلاب</a></li>
+        <li><a href="parents.html">لأولياء الأمور</a></li>
+        <li><a href="teachers.html">للمعلمين</a></li>
+        <li><a href="inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        <li><a href="resources.html">مكتبة المصادر</a></li>
+        <li><a href="feedback.html">رأيك يهمنا</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="a11y-panel" id="a11yPanel" role="region" aria-label="أدوات الوصول الشامل">
+    <div class="wrap">
+      <h2><span aria-hidden="true">◍</span> أدوات الوصول الشامل</h2>
+      <div class="a11y-grid">
+        <div class="a11y-group">
+          <p>حجم الخط</p>
+          <div class="fs-row">
+            <button type="button" data-fs-btn="1" aria-pressed="true">عادي</button>
+            <button type="button" data-fs-btn="2" aria-pressed="false">أكبر</button>
+            <button type="button" data-fs-btn="3" aria-pressed="false">كبير</button>
+            <button type="button" data-fs-btn="4" aria-pressed="false">كبير جدًا</button>
+          </div>
+        </div>
+        <div class="a11y-group">
+          <p>الألوان والحركة</p>
+          <button type="button" class="toggle" id="hcBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> تباين عالٍ</button>
+          <button type="button" class="toggle" id="calmBtn" aria-pressed="false" style="margin-top:8px"><span class="dot" aria-hidden="true"></span> وضع هادي بدون حركة</button>
+        </div>
+        <div class="a11y-group">
+          <p>القراءة الصوتية</p>
+          <button type="button" class="toggle" id="speakBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> <span class="lbl">قراءة الصفحة بصوت عالٍ</span></button>
+          <p class="a11y-note" style="margin-top:8px">بتشتغل بصوت المتصفح العربي على الموبايل والكمبيوتر.</p>
+        </div>
+        <div class="a11y-group">
+          <p>إعادة الضبط</p>
+          <button type="button" class="toggle" id="resetA11y"><span class="dot" aria-hidden="true"></span> رجّع الإعدادات الأصلية</button>
+          <p class="a11y-note" style="margin-top:8px">كل الإعدادات بتتحفظ على جهازك، ومفيش بيانات بتخرج من المتصفح.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker">للمعلمين</span>
+      <h1>كشف الدرجات في دقيقة، وأفكار تقييم تشتغل في الفصل</h1>
+      <p class="lead">أدوات مجانية للمعلم، تشتغل في المتصفح من غير تثبيت برنامج، وبدون رفع ملفات الطلاب على أي سيرفر.</p>
+    </div>
+  </section>
+
+  <section id="tool">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">أداة</span>
+        <h2>كشف الدرجات من إكسل</h2>
+        <p class="lead">افتح ملف الدرجات في إكسل، علّم على الجدول كله وانسخه، والصقه هنا. الأداة بتقرا الصفوف والأعمدة وتجمع الدرجات وتطلع كشف جاهز للطباعة.</p>
+      </div>
+      <div class="tool" id="sheetTool">
+        <div class="tool-head"><h3>حوّل جدولك لكشف مطبوع</h3></div>
+        <div class="tool-body">
+          <div class="row-2">
+            <div class="field"><label for="clsName">الصف</label><input type="text" id="clsName" placeholder="مثال: الخامس الابتدائي — أ"></div>
+            <div class="field"><label for="subjName">المادة</label><input type="text" id="subjName" placeholder="مثال: الرياضيات"></div>
+          </div>
+          <div class="field"><label for="teaName">اسم المعلم</label><input type="text" id="teaName" placeholder="اختياري"></div>
+          <div class="field">
+            <label for="pasteBox">الصق الجدول هنا</label>
+            <div class="hint">الصف الأول لازم يكون عناوين الأعمدة: الاسم، ثم أعمدة الدرجات. الفصل بين الأعمدة بـ Tab من إكسل، أو فاصلة.</div>
+            <textarea id="pasteBox" spellcheck="false" placeholder="الاسم	أعمال السنة	الامتحان	المجموع
+محمد أحمد	18	62	80
+سارة إبراهيم	20	68	88"></textarea>
+          </div>
+          <div class="no-print" style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn" type="button" id="buildSheet">جهّز الكشف</button>
+            <button class="btn ghost" type="button" id="printSheet">اطبع</button>
+          </div>
+          <div class="msg" id="sheetMsg" role="status" aria-live="polite"></div>
+          <div class="result" id="sheetOut"></div>
+          <div class="sheet-title" id="sheetTitle"></div>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:14px;font-size:.9rem">كل الحسابات بتحصل جوه متصفحك. مفيش أي بيانات طلاب بتتسجل عندنا ولا بتتبعت لأي مكان.</p>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">تقييم</span><h2>أفكار تقييم سريعة</h2></div>
+      <div class="grid cols-3">
+        <div class="card"><h3>تذكرة الخروج</h3><p>سؤال واحد في آخر الحصة على ورقة صغيرة: «إيه أهم حاجة فهمتها النهارده؟». بتوريك فهم الفصل كله في دقيقتين.</p></div>
+        <div class="card accent-gold"><h3>تصحيح بالكود</h3><p>بدل الدرجة، اكتب رمز لكل خطأ (مثال: «ت» = ترتيب خطوات، «ح» = حساب). الطالب يعرف غلطه بالظبط وانت بتوفر وقت التصحيح.</p></div>
+        <div class="card accent-sky"><h3>تغذية راجعة في جملتين</h3><p>جملة عن اللي عمله صح، وجملة عن الخطوة الجاية. التغذية الراجعة الوصفية بتحسّن الأداء أكتر من الدرجة لوحدها.</p></div>
+      </div>
+      <p style="margin-top:22px"><a class="btn ghost" href="resources.html">مصادر رسمية للمعلم</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>منصة تعليمية بلا حدود</h3>
+        <p style="font-size:.92rem">منصة تعليمية عربية مجانية، لكل فئات المجتمع المدرسي، تعمل بدون تسجيل وبدون إعلانات.</p>
+      </div>
+      <div>
+        <h3>الأقسام</h3>
+        <ul>
+          <li><a href="students.html">للطلاب</a></li>
+          <li><a href="parents.html">لأولياء الأمور</a></li>
+          <li><a href="teachers.html">للمعلمين</a></li>
+          <li><a href="inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <ul>
+          <li><a href="resources.html">مكتبة المصادر الرسمية</a></li>
+          <li><a href="feedback.html">رأيك يهمنا</a></li>
+          <li><a href="index.html">الرئيسية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> منصة تعليمية بلا حدود — مشروع تعليمي مجاني.</span>
+      <span>إعداد: أشرف السيد الطاهر — أخصائي تكنولوجيا التعليم</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
