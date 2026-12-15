@@ -288,3 +288,7 @@ details summary{cursor:pointer;font-weight:800;min-height:32px}
 details p{margin:10px 0 0;color:var(--muted)}
 .lesson-card .meta{display:flex;gap:8px;flex-wrap:wrap;font-size:.8rem;font-weight:800;color:var(--muted);margin-bottom:8px}
 .lesson-card .meta span{background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+
+/* نموذج رأيك يهمنا (Google Form) */
+.form-embed{width:100%;border:0;display:block;min-height:820px;background:#fff;border-radius:var(--r)}
+.form-shell{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:8px;box-shadow:var(--shadow)}
