@@ -305,3 +305,10 @@ details p{margin:10px 0 0;color:var(--muted)}
 .nav-tile .more{font-size:.92rem;color:var(--teal-2)}
 .nav-tile .ico{margin-bottom:10px}
 .nav-tile:hover h3{color:var(--teal-2)}
+@media (max-width:720px){
+  .nav-tile{flex-direction:row;align-items:center;gap:14px;padding:16px 18px}
+  .nav-tile .ico{margin:0;width:44px;height:44px;flex:0 0 44px}
+  .nav-tile h3{margin:0;flex:1;font-size:1rem}
+  .nav-tile .more{margin:0;font-size:.85rem;white-space:nowrap}
+  .nav-tile .more::after{content:""}
+}
