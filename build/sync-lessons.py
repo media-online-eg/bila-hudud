@@ -28,6 +28,49 @@ def kicker(d):
     parts.append(d['minutes'])
     return ' · '.join(parts)
 
+def _extract_block(html, start_marker, tag):
+    """يستخرج عنصر HTML كامل من أول start_marker لحد إغلاق الوسم المتوازن."""
+    i = html.find(start_marker)
+    if i < 0:
+        return None
+    open_tag = '<' + tag
+    depth = 0
+    j = i
+    while True:
+        nxt_open = html.find(open_tag, j)
+        nxt_close = html.find('</' + tag + '>', j)
+        if nxt_close < 0:
+            return None
+        if 0 <= nxt_open < nxt_close:
+            depth += 1
+            j = nxt_open + len(open_tag)
+        else:
+            depth -= 1
+            j = nxt_close + len(tag) + 3
+            if depth == 0:
+                return html[i:j]
+
+TEMPLATE = ROOT / 'lessons' / 'lesson-template.html'
+
+def ensure_install(html):
+    """يضمن وجود زرار التثبيت ونافذته في صفحة الدرس (من lesson-template.html)."""
+    if not TEMPLATE.exists():
+        return html, False
+    tpl = TEMPLATE.read_text(encoding='utf-8')
+    changed = False
+    if 'id="installBtn"' not in html:
+        btn = _extract_block(tpl, '<button class="a11y-btn install-btn" id="installBtn"', 'button')
+        anchor = '<div class="head-actions">'
+        if btn and anchor in html:
+            html = html.replace(anchor, anchor + '\n      ' + btn.strip(), 1)
+            changed = True
+    if 'id="installHelp"' not in html:
+        dlg = _extract_block(tpl, '<div class="install-dialog" id="installHelp"', 'div')
+        if dlg and '</body>' in html:
+            html = html.replace('</body>', dlg.strip() + '\n\n</body>', 1)
+            changed = True
+    return html, changed
+
 def sync(html, d):
     t = d['title']
     html = re.sub(r'<title>.*?</title>',
@@ -49,6 +92,7 @@ def main():
             continue
         old = p.read_text(encoding='utf-8')
         new = sync(old, d)
+        new, _ = ensure_install(new)
         if new != old:
             changed += 1
             print(('would update ' if CHECK else 'updated ') + d['slug'])
