@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>القيمة المكانية للأعداد — منصة تعليمية بلا حدود</title>
+<meta name="description" content="درس الرياضيات للصف الرابع: القيمة المكانية، منازل الأعداد، والصيغة التحليلية واللفظية، بأمثلة محلولة وأسئلة.">
+<meta name="theme-color" content="#0b3d91">
+<link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../icons/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="منصة تعليمية بلا حدود">
+<meta property="og:title" content="القيمة المكانية للأعداد — منصة تعليمية بلا حدود">
+<meta property="og:description" content="شرح مبسّط من غير كلام تقني: إيه اللي بيحصل جوه الأداة لما تكتبلها سؤال، وليه بتغلط أحيانًا.">
+<meta property="og:image" content="https://bila-hudud.vercel.app/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="القيمة المكانية للأعداد — منصة تعليمية بلا حدود">
+<meta name="twitter:description" content="شرح مبسّط من غير كلام تقني: إيه اللي بيحصل جوه الأداة لما تكتبلها سؤال، وليه بتغلط أحيانًا.">
+<meta name="twitter:image" content="https://bila-hudud.vercel.app/icons/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">روح للمحتوى</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html" aria-label="منصة تعليمية بلا حدود، الصفحة الرئيسية">
+      <span class="mark" aria-hidden="true"><img src="../icons/seal-160.webp" alt="منصة تعليمية بلا حدود" width="54" height="54" decoding="async"></span>
+      <span class="bt">
+        <span class="t1">منصة تعليمية بلا حدود</span>
+        <span class="t2">منصة تعليمية مجانية</span>
+      </span>
+    </a>
+    <div class="head-actions">
+      <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel">
+        <span aria-hidden="true" style="display:inline-flex"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.6" fill="currentColor" stroke="none"/><path d="M5 8.6h14"/><path d="M12 8.6v4.6"/><path d="M12 13.2 9.2 19.6"/><path d="M12 13.2 14.8 19.6"/></svg></span> الوصول الشامل
+      </button>
+      <button class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="siteNav">القائمة</button>
+    </div>
+    <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="../index.html">الرئيسية</a></li>
+        <li><a href="../lessons.html">الدروس</a></li>
+        <li><a href="../ai.html">الذكاء الاصطناعي</a></li>
+        <li><a href="../students.html">للطلاب</a></li>
+        <li><a href="../parents.html">لأولياء الأمور</a></li>
+        <li><a href="../teachers.html">للمعلمين</a></li>
+        <li><a href="../inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        <li><a href="../resources.html">مكتبة المصادر</a></li>
+        <li><a href="../feedback.html">رأيك يهمنا</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="a11y-panel" id="a11yPanel" role="region" aria-label="أدوات الوصول الشامل">
+    <div class="wrap">
+      <h2><span aria-hidden="true" style="display:inline-flex"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.6" fill="currentColor" stroke="none"/><path d="M5 8.6h14"/><path d="M12 8.6v4.6"/><path d="M12 13.2 9.2 19.6"/><path d="M12 13.2 14.8 19.6"/></svg></span> أدوات الوصول الشامل</h2>
+      <div class="a11y-grid">
+        <div class="a11y-group">
+          <p>حجم الخط</p>
+          <div class="fs-row">
+            <button type="button" data-fs-btn="1" aria-pressed="true">عادي</button>
+            <button type="button" data-fs-btn="2" aria-pressed="false">أكبر</button>
+            <button type="button" data-fs-btn="3" aria-pressed="false">كبير</button>
+            <button type="button" data-fs-btn="4" aria-pressed="false">كبير جدًا</button>
+          </div>
+        </div>
+        <div class="a11y-group">
+          <p>الألوان والحركة</p>
+          <button type="button" class="toggle" id="hcBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> تباين عالٍ</button>
+          <button type="button" class="toggle" id="calmBtn" aria-pressed="false" style="margin-top:8px"><span class="dot" aria-hidden="true"></span> وضع هادي بدون حركة</button>
+        </div>
+        <div class="a11y-group">
+          <p>القراءة الصوتية</p>
+          <button type="button" class="toggle" id="speakBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> <span class="lbl">قراءة الصفحة بصوت عالٍ</span></button>
+          <p class="a11y-note" style="margin-top:8px">بتشتغل بصوت المتصفح العربي على الموبايل والكمبيوتر.</p>
+        </div>
+        <div class="a11y-group">
+          <p>إعادة الضبط</p>
+          <button type="button" class="toggle" id="resetA11y"><span class="dot" aria-hidden="true"></span> رجّع الإعدادات الأصلية</button>
+          <p class="a11y-note" style="margin-top:8px">كل الإعدادات بتتحفظ على جهازك، ومفيش بيانات بتخرج من المتصفح.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker">رياضيات · الصف الرابع الابتدائي · الوحدة الأولى: القيمة المكانية · ٧ دقايق قراءة</span>
+      <h1>القيمة المكانية للأعداد</h1>
+      <p class="lead">قيمة الرقم مش شكلها، قيمتها بتيجي من مكانها في العدد. الدرس ده بيخليك تقرأ أي عدد وتفكّه لمنازله.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="panel soft">
+        <h2>أهداف الدرس</h2>
+        <ul class="ticks"><li>تحدد منزلة كل رقم في عدد كبير.</li><li>تحسب القيمة المكانية لأي رقم.</li><li>تكتب العدد بالصيغة التحليلية واللفظية.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--bg2);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>الشرح المكتوب</h2>
+      <p>لما تكتب عدد، كل رقم بيقف في منزلة. المنزلة هي اللي بتحدد قيمة الرقم.</p>
+      <p>من اليمين للشمال: آحاد، عشرات، مئات، آلاف، عشرات الآلاف، مئات الآلاف.</p>
+      <h3>القيمة المكانية = الرقم × قيمة منزلته</h3>
+      <p>في العدد ٤٣٨٢: الرقم ٤ في منزلة الآلاف، فقيمته ٤ × ١٠٠٠ = ٤٠٠٠. والرقم ٣ في المئات = ٣٠٠. والرقم ٨ في العشرات = ٨٠. والرقم ٢ في الآحاد = ٢.</p>
+      <p>ولو جمعت القيم: ٤٠٠٠ + ٣٠٠ + ٨٠ + ٢ = ٤٣٨٢. دي اسمها <strong>الصيغة التحليلية</strong>.</p>
+      <p>والصيغة اللفظية: أربعة آلاف وثلاث مئة واثنان وثمانون.</p>
+      <div class="panel gold">
+        <h3>مثال محلول ١</h3>
+        <p>ما قيمة الرقم ٧ في العدد ٣٠٧٥؟</p>
+        <p style="margin-bottom:0">الرقم ٧ في منزلة العشرات، إذن قيمته ٧ × ١٠ = ٧٠.</p>
+      </div>
+      <div class="panel gold">
+        <h3>مثال محلول ٢</h3>
+        <p>اكتب ٥٠٤٢ بالصيغة التحليلية.</p>
+        <p style="margin-bottom:0">٥ في الآلاف = ٥٠٠٠، و٠ في المئات = ٠، و٤ في العشرات = ٤٠، و٢ في الآحاد = ٢. إذن ٥٠٠٠ + ٠ + ٤٠ + ٢. الصفر بيحجز المنزلة، فمش بنشيله من الشكل.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>الشكل التوضيحي</h2>
+            <figure>
+        <svg viewBox="0 0 460 200" role="img" aria-labelledby="pv-t pv-d">
+          <title id="pv-t">منازل العدد ٤٣٨٢ والقيمة المكانية لكل رقم</title>
+          <desc id="pv-d">جدول من أربع خانات من اليمين لليسار: آحاد ٢، عشرات ٨، مئات ٣، آلاف ٤، وتحت كل خانة قيمتها: ٢ و٨٠ و٣٠٠ و٤٠٠٠.</desc>
+          <rect width="460" height="200" rx="14" fill="#f2f8f6"/>
+          <g font-family="Cairo,sans-serif" text-anchor="middle">
+            <text x="230" y="26" font-size="13" font-weight="700" fill="#0a4f45">العدد ٤٣٨٢</text>
+            <rect x="40" y="40" width="90" height="44" rx="8" fill="#0e6b5e"/><text x="85" y="68" font-size="18" fill="#fff">٤</text>
+            <rect x="135" y="40" width="90" height="44" rx="8" fill="#0e6b5e"/><text x="180" y="68" font-size="18" fill="#fff">٣</text>
+            <rect x="230" y="40" width="90" height="44" rx="8" fill="#0e6b5e"/><text x="275" y="68" font-size="18" fill="#fff">٨</text>
+            <rect x="325" y="40" width="90" height="44" rx="8" fill="#0e6b5e"/><text x="370" y="68" font-size="18" fill="#fff">٢</text>
+            <text x="85" y="104" font-size="12" fill="#123">آلاف</text>
+            <text x="180" y="104" font-size="12" fill="#123">مئات</text>
+            <text x="275" y="104" font-size="12" fill="#123">عشرات</text>
+            <text x="370" y="104" font-size="12" fill="#123">آحاد</text>
+            <text x="85" y="128" font-size="13" font-weight="700" fill="#0a4f45">٤٠٠٠</text>
+            <text x="180" y="128" font-size="13" font-weight="700" fill="#0a4f45">٣٠٠</text>
+            <text x="275" y="128" font-size="13" font-weight="700" fill="#0a4f45">٨٠</text>
+            <text x="370" y="128" font-size="13" font-weight="700" fill="#0a4f45">٢</text>
+            <text x="230" y="164" font-size="12" fill="#123">٤٠٠٠ + ٣٠٠ + ٨٠ + ٢ = ٤٣٨٢</text>
+            <text x="230" y="184" font-size="11" fill="#123">الصيغة التحليلية للعدد</text>
+          </g>
+        </svg>
+        <figcaption>الشكل جدول للعدد ٤٣٨٢ من الشمال لليمين: خانة الآلاف فيها ٤ وقيمتها ٤٠٠٠، خانة المئات فيها ٣ وقيمتها ٣٠٠، خانة العشرات فيها ٨ وقيمتها ٨٠، خانة الآحاد فيها ٢ وقيمتها ٢. وتحت الجدول الصيغة التحليلية: ٤٠٠٠ + ٣٠٠ + ٨٠ + ٢ = ٤٣٨٢. كل ده مكتوب في الشرح فوق.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+
+  <section style="background:var(--bg2);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>المصدر</h2>
+      <div class="panel">
+        <p>الدرس ده مبني على كتاب الرياضيات للصف الرابع الابتدائي، الفصل الدراسي الأول، الوحدة الأولى: القيمة المكانية، المفهوم ١-١ (تعزيز القيمة المكانية).</p><p style="margin-bottom:0"><a href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Math_Ar_prim4_t1.pdf" target="_blank" rel="noopener">كتاب الوزارة الرسمي (PDF) — الصف الرابع، الترم الأول</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>أسئلة وأجوبة</h2>
+      <details><summary>إيه الفرق بين الرقم والقيمة المكانية؟</summary><p>الرقم شكله زي ما هو (٤)، لكن قيمته المكانية بتتحدد بمنزلته: في الآلاف = ٤٠٠٠.</p></details><details><summary>ما قيمة الرقم ٦ في ١٦٢٤؟</summary><p>٦ في منزلة المئات، فقيمتها ٦٠٠.</p></details><details><summary>اكتب ٢٨٠٥ بالصيغة التحليلية.</summary><p>٢٠٠٠ + ٨٠٠ + ٠ + ٥.</p></details><details><summary>ليه بنكتب الصفر في التحليل؟</summary><p>عشان يحجز المنزلة، ولو شيلناه يتغيّر شكل العدد.</p></details><details><summary>إيه الصيغة اللفظية للعدد ٧٠٩؟</summary><p>سبع مئة وتسعة.</p></details>
+      <p class="muted" style="font-size:.9rem">حلّها بنفسك الأول قبل ما تفتح الإجابة.</p>
+    </div>
+  </section>
+
+  <section style="background:var(--bg2);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>مراجعة سريعة</h2>
+      <ul class="ticks"><li>كل رقم قيمته بتتحدد من منزلته.</li><li>المنازل من اليمين: آحاد، عشرات، مئات، آلاف.</li><li>القيمة المكانية = الرقم × قيمة المنزلة.</li><li>الصيغة التحليلية = مجموع قيم المنازل.</li><li>الصفر بيحجز المنزلة، ومينفعش يتشال.</li></ul>
+      <div class="lesson-nav"><a class="btn ghost" href="../lessons.html">كل الدروس</a></div>
+    </div>
+  </section>
+
+</main></main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="../icons/seal-96.webp" alt="شعار منصة تعليمية بلا حدود" width="46" height="46" decoding="async"><h3>منصة تعليمية بلا حدود</h3></div>
+      </div>
+      <div>
+        <h3>الأقسام</h3>
+        <ul>
+          <li><a href="../students.html">للطلاب</a></li>
+          <li><a href="../parents.html">لأولياء الأمور</a></li>
+          <li><a href="../teachers.html">للمعلمين</a></li>
+          <li><a href="../inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <ul>
+          <li><a href="../resources.html">مكتبة المصادر الرسمية</a></li>
+          <li><a href="../feedback.html">رأيك يهمنا</a></li>
+          <li><a href="../index.html">الرئيسية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> منصة تعليمية بلا حدود — مشروع تعليمي مجاني.</span>
+      <span>إعداد: أشرف السيد الطاهر — أخصائي تكنولوجيا التعليم</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>
