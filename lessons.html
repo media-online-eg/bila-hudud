@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدروس — منصة تعليمية بلا حدود</title>
+<meta name="description" content="دروس مكتوبة ومصوّرة مع فيديو رسمي من قناة مدرستنا: رياضيات وعلوم ولغة عربية للمرحلة الابتدائية.">
+<meta name="theme-color" content="#0e6b5e">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى الرئيسي</a>
+
+<div class="strip">
+  <div class="wrap">
+    <span><i>●</i> مجانية بالكامل</span>
+    <span><i>●</i> بدون تسجيل ولا بيانات شخصية</span>
+    <span><i>●</i> تعمل على الموبايل والتابلت</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path d="M14 44V26a3 3 0 0 1 3-3h11a4 4 0 0 1 4 4v20a4 4 0 0 0-4-4H14z" fill="#fbf1de"/>
+          <path d="M50 44V26a3 3 0 0 0-3-3H36a4 4 0 0 0-4 4v20a4 4 0 0 1 4-4h14z" fill="#fff"/>
+          <circle cx="32" cy="20" r="4" fill="#a9711a"/>
+        </svg>
+      </span>
+      <span class="bt">
+        <span class="t1">منصة تعليمية بلا حدود</span>
+        <span class="t2">تعلّم لكل فئة، مجانًا وبدون تسجيل</span>
+      </span>
+    </a>
+    <div class="head-actions">
+      <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel">
+        <span aria-hidden="true">◍</span> الوصول الشامل
+      </button>
+      <button class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="siteNav">القائمة</button>
+    </div>
+    <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="lessons.html">الدروس</a></li>
+        <li><a href="students.html">للطلاب</a></li>
+        <li><a href="parents.html">لأولياء الأمور</a></li>
+        <li><a href="teachers.html">للمعلمين</a></li>
+        <li><a href="inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        <li><a href="resources.html">مكتبة المصادر</a></li>
+        <li><a href="feedback.html">رأيك يهمنا</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="a11y-panel" id="a11yPanel" role="region" aria-label="أدوات الوصول الشامل">
+    <div class="wrap">
+      <h2><span aria-hidden="true">◍</span> أدوات الوصول الشامل</h2>
+      <div class="a11y-grid">
+        <div class="a11y-group">
+          <p>حجم الخط</p>
+          <div class="fs-row">
+            <button type="button" data-fs-btn="1" aria-pressed="true">عادي</button>
+            <button type="button" data-fs-btn="2" aria-pressed="false">أكبر</button>
+            <button type="button" data-fs-btn="3" aria-pressed="false">كبير</button>
+            <button type="button" data-fs-btn="4" aria-pressed="false">كبير جدًا</button>
+          </div>
+        </div>
+        <div class="a11y-group">
+          <p>الألوان والحركة</p>
+          <button type="button" class="toggle" id="hcBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> تباين عالٍ</button>
+          <button type="button" class="toggle" id="calmBtn" aria-pressed="false" style="margin-top:8px"><span class="dot" aria-hidden="true"></span> وضع هادي بدون حركة</button>
+        </div>
+        <div class="a11y-group">
+          <p>القراءة الصوتية</p>
+          <button type="button" class="toggle" id="speakBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> <span class="lbl">قراءة الصفحة بصوت عالٍ</span></button>
+          <p class="a11y-note" style="margin-top:8px">بتشتغل بصوت المتصفح العربي على الموبايل والكمبيوتر.</p>
+        </div>
+        <div class="a11y-group">
+          <p>إعادة الضبط</p>
+          <button type="button" class="toggle" id="resetA11y"><span class="dot" aria-hidden="true"></span> رجّع الإعدادات الأصلية</button>
+          <p class="a11y-note" style="margin-top:8px">كل الإعدادات بتتحفظ على جهازك، ومفيش بيانات بتخرج من المتصفح.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker">الدروس</span>
+      <h1>دروس مكتوبة ومصوّرة، ومعاها فيديو رسمي</h1>
+      <p class="lead">كل درس فيه شرح مكتوب بلغة الصف، ورسم توضيحي من إعداد المنصة، وفيديو من قناة رسمية تابعة للوزارة. بنبدأ بموضوعات أساسية في الرياضيات والعلوم واللغة العربية، وبنزوّد باستمرار.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>الدروس المتاحة الآن</h2>
+        <p class="lead">اضغط على أي درس تفتح الصفحة كاملة: أهداف، شرح، رسم، فيديو، وتدريبات بإجاباتها.</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="card lesson-card">
+          <div class="meta"><span>رياضيات</span><span>الصف الرابع الابتدائي</span><span>٦ دقايق قراءة</span></div>
+          <h3>القسمة بنموذج المساحة</h3>
+          <p>طريقة بتحوّل القسمة لمسألة مستطيل، وتخليك تشوف ليه الناتج صح، مش بس تحفظ الخطوات.</p>
+          <a class="more" href="division-area-model.html">افتح الدرس</a>
+        </article>
+<article class="card lesson-card">
+          <div class="meta"><span>علوم</span><span>الصف الرابع الابتدائي</span><span>٧ دقايق قراءة</span></div>
+          <h3>التغيرات الكيميائية</h3>
+          <p>إزاي تعرف إن حاجة اتغيرت كيميائيًا وطلعت منها مادة جديدة، وإيه الفرق بينها وبين التغير الفيزيائي.</p>
+          <a class="more" href="chemical-changes.html">افتح الدرس</a>
+        </article>
+<article class="card lesson-card">
+          <div class="meta"><span>علوم</span><span>الصف الخامس الابتدائي</span><span>٦ دقايق قراءة</span></div>
+          <h3>رياح الخماسين</h3>
+          <p>ليه بيهب علينا في الربيع هوا حر ومحمّل بالتراب، وإيه اللي بيخليه يحصل، وإزاي نتعامل معاه.</p>
+          <a class="more" href="khamaseen-winds.html">افتح الدرس</a>
+        </article>
+<article class="card lesson-card">
+          <div class="meta"><span>لغة عربية</span><span>الصف الرابع الابتدائي</span><span>٦ دقايق قراءة</span></div>
+          <h3>إزاي تفهم كلمة جديدة في نص شعري</h3>
+          <p>خطوات مرتبة بتحوّل «الكلمة اللي مش فاهمها» لحاجة واضحة، من غير ما تحفظ معنى من غير فهم.</p>
+          <a class="more" href="poem-vocabulary.html">افتح الدرس</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="grid cols-2">
+        <div class="panel">
+          <h2>إزاي بنختار الدروس؟</h2>
+          <p>بنختار الموضوعات اللي بيوقف عندها الطالب فعلًا ويكمل عليها: مهارة أساسية في الرياضيات، وظاهرة علمية من المنهج، ومهارة قراءة في اللغة العربية.</p>
+          <ul class="ticks">
+            <li>الشرح مكتوب بلغة الصف نفسه، مش منقول.</li>
+            <li>الرسم التوضيحي من إعدادنا، ومش صورة من الإنترنت.</li>
+            <li>الفيديو دايمًا من قناة رسمية، ومكتوب مصدره تحت الفيديو.</li>
+            <li>كل تدريب معاه إجابة، عشان تراجع نفسك.</li>
+          </ul>
+        </div>
+        <div class="panel gold">
+          <h2>الدروس الجاية</h2>
+          <p>الخطة إن كل مادة يبقى ليها سلسلة دروس متتابعة، وبنزوّد درس جديد كل ما نتأكد من مصدر فيديو رسمي ومن صحة الشرح.</p>
+          <p style="margin-bottom:0">لو عندك موضوع محتاجه في صفك، ابعتهولنا من صفحة <a href="feedback.html">رأيك يهمنا</a> وهنحطه في الأولوية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>منصة تعليمية بلا حدود</h3>
+        <p style="font-size:.92rem">منصة تعليمية عربية مجانية، لكل فئات المجتمع المدرسي، تعمل بدون تسجيل وبدون إعلانات.</p>
+      </div>
+      <div>
+        <h3>الأقسام</h3>
+        <ul>
+          <li><a href="students.html">للطلاب</a></li>
+          <li><a href="parents.html">لأولياء الأمور</a></li>
+          <li><a href="teachers.html">للمعلمين</a></li>
+          <li><a href="inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <ul>
+          <li><a href="resources.html">مكتبة المصادر الرسمية</a></li>
+          <li><a href="feedback.html">رأيك يهمنا</a></li>
+          <li><a href="index.html">الرئيسية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> منصة تعليمية بلا حدود — مشروع تعليمي مجاني.</span>
+      <span>إعداد: أشرف السيد الطاهر — أخصائي تكنولوجيا التعليم</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
