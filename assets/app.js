@@ -91,6 +91,22 @@
     }
   }
 
+  // نقسّم نص الصفحة لجمل قصيرة، ونقراها ورا بعض. كده الدرس الطويل بيتقرا كله
+  // (المتصفحات بتبطّل الصوت لو النص أطول من حد معيّن).
+  function splitForSpeech(text) {
+    var parts = text.replace(/([.!؟?؛])\s+/g, '$1\u0001').split('\u0001');
+    var chunks = [];
+    var buf = '';
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i].trim();
+      if (!p) continue;
+      if ((buf + ' ' + p).length > 180 && buf) { chunks.push(buf); buf = p; }
+      else { buf = buf ? buf + ' ' + p : p; }
+    }
+    if (buf) chunks.push(buf);
+    return chunks;
+  }
+
   function readPage() {
     if (!window.speechSynthesis) {
       alert('متصفحك لا يدعم القراءة الصوتية. جرّب متصفح كروم أو إيدج أو سفاري.');
@@ -99,20 +115,26 @@
     var main = document.getElementById('main') || document.body;
     var text = (main.innerText || '').replace(/\s+/g, ' ').trim();
     if (!text) return;
-    if (text.length > 6000) text = text.slice(0, 6000);
-    var u = new SpeechSynthesisUtterance(text);
+    var chunks = splitForSpeech(text);
+    if (!chunks.length) return;
     var v = arabicVoice();
-    if (v) u.voice = v;
-    u.lang = 'ar-EG';
-    u.rate = 0.95;
-    u.onend = function () { stopReading(); };
-    u.onerror = function () { stopReading(); };
     window.speechSynthesis.cancel();
-    window.speechSynthesis.speak(u);
     speaking = true;
     speakBtn.setAttribute('aria-pressed', 'true');
     var lbl = speakBtn.querySelector('.lbl');
     if (lbl) lbl.textContent = 'إيقاف القراءة';
+    var idx = 0;
+    var speakNext = function () {
+      if (!speaking || idx >= chunks.length) { stopReading(); return; }
+      var u = new SpeechSynthesisUtterance(chunks[idx++]);
+      if (v) u.voice = v;
+      u.lang = 'ar-EG';
+      u.rate = 0.95;
+      u.onend = function () { if (speaking) speakNext(); };
+      u.onerror = function () { stopReading(); };
+      window.speechSynthesis.speak(u);
+    };
+    speakNext();
   }
 
   if (speakBtn) {
@@ -123,6 +145,61 @@
       window.speechSynthesis.onvoiceschanged = function () {};
       window.speechSynthesis.getVoices();
     }
+  }
+
+  /* ---------- فهرس الدروس: تصفية ---------- */
+  var lessonList = document.getElementById('lessonList');
+  if (lessonList) {
+    var lSearch = document.getElementById('lessonSearch');
+    var lGrade = document.getElementById('gradeFilter');
+    var lCount = document.getElementById('lessonCount');
+    var lEmpty = document.getElementById('lessonEmpty');
+    var lChips = Array.prototype.slice.call(document.querySelectorAll('.lf-subjects .chip'));
+    var subject = '';
+
+    var norm = function (t) {
+      return (t || '').replace(/[\u064B-\u0652\u0640]/g, '').replace(/[\u0623\u0625\u0622]/g, '\u0627')
+        .replace(/\u0649/g, '\u064A').replace(/\u0629/g, '\u0647').replace(/\s+/g, ' ').trim().toLowerCase();
+    };
+
+    var applyFilter = function () {
+      var q = norm(lSearch ? lSearch.value : '');
+      var g = lGrade ? lGrade.value : '';
+      var shown = 0;
+      var blocks = lessonList.querySelectorAll('.subject-block');
+      Array.prototype.forEach.call(blocks, function (block) {
+        var cards = block.querySelectorAll('.lesson-card');
+        var vis = 0;
+        Array.prototype.forEach.call(cards, function (card) {
+          var okSub = !subject || card.getAttribute('data-subject') === subject;
+          var okGrade = !g || card.getAttribute('data-grade') === g;
+          var okText = !q || norm(card.textContent).indexOf(q) !== -1;
+          var show = okSub && okGrade && okText;
+          card.hidden = !show;
+          if (show) vis++;
+        });
+        block.hidden = vis === 0;
+        shown += vis;
+      });
+      if (lCount) {
+        lCount.textContent = shown === 0 ? 'مفيش دروس مطابقة' : (shown === 1 ? 'درس واحد ظاهر' : (shown === 2 ? 'درسان ظاهران' : shown + ' دروس ظاهرة'));
+      }
+      if (lEmpty) lEmpty.hidden = shown !== 0;
+    };
+
+    lChips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        subject = chip.getAttribute('data-subject') || '';
+        lChips.forEach(function (c) {
+          var on = c === chip;
+          c.classList.toggle('is-on', on);
+          c.setAttribute('aria-pressed', String(on));
+        });
+        applyFilter();
+      });
+    });
+    if (lSearch) lSearch.addEventListener('input', applyFilter);
+    if (lGrade) lGrade.addEventListener('change', applyFilter);
   }
 
   /* ---------- قائمة الموبايل ---------- */
