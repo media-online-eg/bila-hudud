@@ -147,6 +147,86 @@
     }
   }
 
+  /* ---------- تثبيت التطبيق (PWA) ---------- */
+  var installBtn = document.getElementById('installBtn');
+  // النافذة ممكن تكون متحطّة بعد السكربت في الصفحة، فبنجيبها وقت الحاجة
+  function helpEl() { return document.getElementById('installHelp'); }
+  function helpCloseEl() { return document.getElementById('installHelpClose'); }
+  var deferredPrompt = null;
+  var lastFocus = null;
+
+  function isStandalone() {
+    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+      window.navigator.standalone === true;
+  }
+
+  function showInstallBtn() {
+    if (installBtn && !isStandalone()) installBtn.hidden = false;
+  }
+
+  function openInstallHelp() {
+    var dlg = helpEl();
+    if (!dlg) return;
+    lastFocus = document.activeElement;
+    dlg.hidden = false;
+    var closeBtn = helpCloseEl();
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeInstallHelp() {
+    var dlg = helpEl();
+    if (!dlg) return;
+    dlg.hidden = true;
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    showInstallBtn();
+  });
+
+  window.addEventListener('appinstalled', function () {
+    deferredPrompt = null;
+    if (installBtn) installBtn.hidden = true;
+    closeInstallHelp();
+  });
+
+  if (installBtn) {
+    installBtn.addEventListener('click', function () {
+      if (deferredPrompt && typeof deferredPrompt.prompt === 'function') {
+        deferredPrompt.prompt();
+        var choice = deferredPrompt.userChoice;
+        var done = function () { deferredPrompt = null; };
+        if (choice && typeof choice.then === 'function') choice.then(done, done); else done();
+      } else {
+        openInstallHelp();
+      }
+    });
+    // لو المتصفح مش بيبعت beforeinstallprompt (سفاري مثلًا)، بنعرض الزرار
+    // وبيفتح تعليمات التثبيت بدل ما يفضل مخفي.
+    setTimeout(function () {
+      if (!deferredPrompt && !isStandalone()) showInstallBtn();
+    }, 2500);
+  }
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.id === 'installHelpClose') closeInstallHelp();
+    else if (e.target && e.target.id === 'installHelp') closeInstallHelp();
+  });
+  document.addEventListener('keydown', function (e) {
+    var dlg = helpEl();
+    if (e.key === 'Escape' && dlg && !dlg.hidden) closeInstallHelp();
+  });
+
+  /* ---------- service worker: تشغيل أوفلاين ---------- */
+  var swAllowed = location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+  if ('serviceWorker' in navigator && swAllowed) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js').catch(function () {});
+    });
+  }
+
   /* ---------- فهرس الدروس: تصفية ---------- */
   var lessonList = document.getElementById('lessonList');
   if (lessonList) {
