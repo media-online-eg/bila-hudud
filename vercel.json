@@ -1,0 +1,85 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/ai-basics",
+      "destination": "/lessons/ai-basics",
+      "permanent": true
+    },
+    {
+      "source": "/ai-basics.html",
+      "destination": "/lessons/ai-basics",
+      "permanent": true
+    },
+    {
+      "source": "/ai-study",
+      "destination": "/lessons/ai-study",
+      "permanent": true
+    },
+    {
+      "source": "/ai-study.html",
+      "destination": "/lessons/ai-study",
+      "permanent": true
+    },
+    {
+      "source": "/digital-safety",
+      "destination": "/lessons/digital-safety",
+      "permanent": true
+    },
+    {
+      "source": "/digital-safety.html",
+      "destination": "/lessons/digital-safety",
+      "permanent": true
+    },
+    {
+      "source": "/digital-skills-teacher",
+      "destination": "/lessons/digital-skills-teacher",
+      "permanent": true
+    },
+    {
+      "source": "/digital-skills-teacher.html",
+      "destination": "/lessons/digital-skills-teacher",
+      "permanent": true
+    },
+    {
+      "source": "/division-area-model",
+      "destination": "/lessons/division-area-model",
+      "permanent": true
+    },
+    {
+      "source": "/division-area-model.html",
+      "destination": "/lessons/division-area-model",
+      "permanent": true
+    },
+    {
+      "source": "/chemical-changes",
+      "destination": "/lessons/chemical-changes",
+      "permanent": true
+    },
+    {
+      "source": "/chemical-changes.html",
+      "destination": "/lessons/chemical-changes",
+      "permanent": true
+    },
+    {
+      "source": "/khamaseen-winds",
+      "destination": "/lessons/khamaseen-winds",
+      "permanent": true
+    },
+    {
+      "source": "/khamaseen-winds.html",
+      "destination": "/lessons/khamaseen-winds",
+      "permanent": true
+    },
+    {
+      "source": "/poem-vocabulary",
+      "destination": "/lessons/poem-vocabulary",
+      "permanent": true
+    },
+    {
+      "source": "/poem-vocabulary.html",
+      "destination": "/lessons/poem-vocabulary",
+      "permanent": true
+    }
+  ]
+}
