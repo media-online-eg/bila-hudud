@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الذكاء الاصطناعي في المذاكرة: تستخدمه من غير ما تعتمد عليه — منصة تعليمية بلا حدود</title>
+<meta name="description" content="ثلاث طرق آمنة تخلي الأداة تساعدك تفهم أسرع، وثلاث أخطاء بتضعف مستواك لو عملتها.">
+<meta name="theme-color" content="#0e6b5e">
+<link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى الرئيسي</a>
+
+<div class="strip">
+  <div class="wrap">
+    <span><i>●</i> مجانية بالكامل</span>
+    <span><i>●</i> بدون تسجيل ولا بيانات شخصية</span>
+    <span><i>●</i> تعمل على الموبايل والتابلت</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html">
+      <span class="mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path d="M14 44V26a3 3 0 0 1 3-3h11a4 4 0 0 1 4 4v20a4 4 0 0 0-4-4H14z" fill="#fbf1de"/>
+          <path d="M50 44V26a3 3 0 0 0-3-3H36a4 4 0 0 0-4 4v20a4 4 0 0 1 4-4h14z" fill="#fff"/>
+          <circle cx="32" cy="20" r="4" fill="#a9711a"/>
+        </svg>
+      </span>
+      <span class="bt">
+        <span class="t1">منصة تعليمية بلا حدود</span>
+        <span class="t2">تعلّم لكل فئة، مجانًا وبدون تسجيل</span>
+      </span>
+    </a>
+    <div class="head-actions">
+      <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel">
+        <span aria-hidden="true">◍</span> الوصول الشامل
+      </button>
+      <button class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="siteNav">القائمة</button>
+    </div>
+    <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="../index.html">الرئيسية</a></li>
+        <li><a href="../lessons.html">الدروس</a></li>
+        <li><a href="../ai.html">الذكاء الاصطناعي</a></li>
+        <li><a href="../students.html">للطلاب</a></li>
+        <li><a href="../parents.html">لأولياء الأمور</a></li>
+        <li><a href="../teachers.html">للمعلمين</a></li>
+        <li><a href="../inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        <li><a href="../resources.html">مكتبة المصادر</a></li>
+        <li><a href="../feedback.html">رأيك يهمنا</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="a11y-panel" id="a11yPanel" role="region" aria-label="أدوات الوصول الشامل">
+    <div class="wrap">
+      <h2><span aria-hidden="true">◍</span> أدوات الوصول الشامل</h2>
+      <div class="a11y-grid">
+        <div class="a11y-group">
+          <p>حجم الخط</p>
+          <div class="fs-row">
+            <button type="button" data-fs-btn="1" aria-pressed="true">عادي</button>
+            <button type="button" data-fs-btn="2" aria-pressed="false">أكبر</button>
+            <button type="button" data-fs-btn="3" aria-pressed="false">كبير</button>
+            <button type="button" data-fs-btn="4" aria-pressed="false">كبير جدًا</button>
+          </div>
+        </div>
+        <div class="a11y-group">
+          <p>الألوان والحركة</p>
+          <button type="button" class="toggle" id="hcBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> تباين عالٍ</button>
+          <button type="button" class="toggle" id="calmBtn" aria-pressed="false" style="margin-top:8px"><span class="dot" aria-hidden="true"></span> وضع هادي بدون حركة</button>
+        </div>
+        <div class="a11y-group">
+          <p>القراءة الصوتية</p>
+          <button type="button" class="toggle" id="speakBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> <span class="lbl">قراءة الصفحة بصوت عالٍ</span></button>
+          <p class="a11y-note" style="margin-top:8px">بتشتغل بصوت المتصفح العربي على الموبايل والكمبيوتر.</p>
+        </div>
+        <div class="a11y-group">
+          <p>إعادة الضبط</p>
+          <button type="button" class="toggle" id="resetA11y"><span class="dot" aria-hidden="true"></span> رجّع الإعدادات الأصلية</button>
+          <p class="a11y-note" style="margin-top:8px">كل الإعدادات بتتحفظ على جهازك، ومفيش بيانات بتخرج من المتصفح.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker">تكنولوجيا وذكاء اصطناعي · طلاب ومعلمون · ٨ دقايق قراءة</span>
+      <h1>الذكاء الاصطناعي في المذاكرة: تستخدمه من غير ما تعتمد عليه</h1>
+      <p class="lead">ثلاث طرق آمنة تخلي الأداة تساعدك تفهم أسرع، وثلاث أخطاء بتضعف مستواك لو عملتها.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="panel soft">
+        <h2>أهداف الدرس</h2>
+        <ul class="ticks"><li>تعرف الاستخدامات اللي بتزوّد الفهم.</li><li>تتجنّب الاستخدام اللي بيلغي مجهودك.</li><li>تتحقق من أي إجابة قبل ما تعتمد عليها.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>الشرح المكتوب</h2>
+      <p>الأداة مفيدة لما تستخدمها كـ<strong>مدرّس مساعد</strong>، ومضرّة لما تستخدمها كـ<strong>بديل عن المذاكرة</strong>. الفرق كله في إنت بتعمل إيه بعد ما تاخد الإجابة.</p>
+      <div class="panel soft">
+        <h3>ثلاث طرق بتزوّد فهمك</h3>
+        <ul class="ticks" style="margin-bottom:0">
+          <li><strong>اشرحلي بطريقة تانية:</strong> «اشرحلي الكسور كأني في الصف الرابع بمثال من الحياة».</li>
+          <li><strong>اسألني أسئلة:</strong> «اسألني ٥ أسئلة على الدرس ده، وبعد كل إجابة قولي غلطتي فين».</li>
+          <li><strong>لخّص وخلّيني أراجع:</strong> «اعمل ملخص ٧ نقاط، وبعدين اسألني عن النقاط دي».</li>
+        </ul>
+      </div>
+      <div class="panel gold">
+        <h3>ثلاث أخطاء لازم تتجنبها</h3>
+        <ul class="ticks" style="margin-bottom:0">
+          <li><strong>نسخ الإجابة زي ما هي:</strong> بتحس إنك خلصت، وفي الحقيقة مخك ما اشتغلش.</li>
+          <li><strong>الثقة من غير مراجعة:</strong> الأرقام والأسماء والتواريخ لازم تتراجع من مصدر رسمي.</li>
+          <li><strong>وضع بيانات شخصية:</strong> ما تكتبش اسمك الكامل أو رقمك أو صورك أو بيانات أسرتك في الأداة.</li>
+        </ul>
+      </div>
+      <p><strong>قاعدة عملية:</strong> خُد الإجابة، اقفل الشاشة، واكتب الفكرة بكلامك على ورقة. لو ما قدرتش تكتبها، يبقى إنت ما فهمتهاش لسه — ارجع للدرس مش للأداة.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>الرسم التوضيحي</h2>
+      <figure>
+        <svg viewBox="0 0 440 200" role="img" aria-labelledby="t2a t2b">
+          <title id="t2a">استخدام مفيد مقابل استخدام ضار للذكاء الاصطناعي</title>
+          <desc id="t2b">مسار أخضر: سؤال ثم فهم ثم كتابة بكلامك. مسار أحمر: نسخ الإجابة مباشرة بدون فهم.</desc>
+          <rect x="0" y="0" width="440" height="200" rx="14" fill="#fdf7ee"/>
+          <rect x="18" y="26" width="196" height="150" rx="14" fill="#e7f2ef" stroke="#0e6b5e" stroke-width="2"/>
+          <text x="116" y="52" text-anchor="middle" font-family="Cairo,sans-serif" font-size="13" fill="#0a4f45">استخدام مفيد</text>
+          <text x="116" y="80" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" fill="#12232e">سؤال واضح ← شرح</text>
+          <text x="116" y="104" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" fill="#12232e">← أسئلة تدريب ← مراجعة</text>
+          <text x="116" y="128" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" fill="#12232e">← كتابة بكلامك</text>
+          <text x="116" y="156" text-anchor="middle" font-family="Cairo,sans-serif" font-size="11" fill="#4c5d69">الفهم بيزيد</text>
+          <rect x="226" y="26" width="196" height="150" rx="14" fill="#fdecec" stroke="#b33a3a" stroke-width="2"/>
+          <text x="324" y="52" text-anchor="middle" font-family="Cairo,sans-serif" font-size="13" fill="#8f1f1f">استخدام ضار</text>
+          <text x="324" y="80" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" fill="#12232e">سؤال ← نسخ الإجابة</text>
+          <text x="324" y="104" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" fill="#12232e">← تسليم</text>
+          <text x="324" y="128" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" fill="#12232e">← صفر فهم</text>
+          <text x="324" y="156" text-anchor="middle" font-family="Cairo,sans-serif" font-size="11" fill="#8f1f1f">الامتحان بيكشف الفرق</text>
+        </svg>
+        <figcaption>رسم من إعداد المنصة يقارن المسار اللي بيبني الفهم بالمسار اللي بيلغيه.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>الفيديو</h2>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/GYtwYJHG9Dg" title="الذكاء الاصطناعي للمعلم (٥): درس واحد بثلاث مستويات وكويز تشخيصي" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <p class="muted" style="margin-top:12px;font-size:.9rem">الفيديو من قناة <strong>أشرف الطاهر</strong> التعليمية (إعداد المنصة)، ومش مادة من طرف خارجي. لو مش ظاهر عندك، <a href="https://www.youtube.com/watch?v=GYtwYJHG9Dg" target="_blank" rel="noopener">افتحه على يوتيوب</a>.</p>
+    </div>
+  </section>
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>جرّب بنفسك</h2>
+      <details><summary>ليه نسخ إجابة الأداة بيضرّك في الامتحان؟</summary><p>لأنك بتسلّم شغل مش فاهمه، والامتحان بيسأل بطريقة مختلفة، فما بتقدرش تجاوب.</p></details><details><summary>إيه أفضل صيغة تطلب بيها شرح؟</summary><p>تحديد المستوى والمثال: «اشرحلي بمثال من الحياة كأني في الصف الرابع».</p></details><details><summary>إيه البيانات اللي ما تكتبهاش في أي أداة؟</summary><p>الاسم الكامل، أرقام التليفون، العنوان، صورك أو صور أسرتك، وأي بيانات عن المدرسة.</p></details>
+      <p class="muted" style="font-size:.9rem">حلّها بنفسك الأول قبل ما تفتح الإجابة.</p>
+      <div class="lesson-nav"><a class="btn ghost" href="../ai.html">كل دروس المحور</a><a class="btn ghost" href="ai-basics.html">السابق: إيه هو الذكاء الاصطناعي، وإزاي بيفهم الك</a><a class="btn" href="digital-skills-teacher.html">التالي: المهارات الرقمية الأساسية للمعلم</a></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>منصة تعليمية بلا حدود</h3>
+        <p style="font-size:.92rem">منصة تعليمية عربية مجانية، لكل فئات المجتمع المدرسي، تعمل بدون تسجيل وبدون إعلانات.</p>
+      </div>
+      <div>
+        <h3>الأقسام</h3>
+        <ul>
+          <li><a href="../students.html">للطلاب</a></li>
+          <li><a href="../parents.html">لأولياء الأمور</a></li>
+          <li><a href="../teachers.html">للمعلمين</a></li>
+          <li><a href="../inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <ul>
+          <li><a href="../resources.html">مكتبة المصادر الرسمية</a></li>
+          <li><a href="../feedback.html">رأيك يهمنا</a></li>
+          <li><a href="../index.html">الرئيسية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> منصة تعليمية بلا حدود — مشروع تعليمي مجاني.</span>
+      <span>إعداد: أشرف السيد الطاهر — أخصائي تكنولوجيا التعليم</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>
