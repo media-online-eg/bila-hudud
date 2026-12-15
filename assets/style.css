@@ -231,6 +231,16 @@ body.hc .kicker,body.hc .hero-tags li,body.hc .badge-row li{background:#000;bord
 body.hc th{background:#000;color:#ffe066;border-bottom:2px solid #fff}
 body.hc .hero-banner{border-bottom:2px solid #fff}
 
+
+body.hc .a11y-panel,body.hc .a11y-group,body.hc .fs-row button,body.hc .toggle,body.hc .card .ico,body.hc .news-list .tag,body.hc .kicker,body.hc .hero-tags li{background:#000;color:#fff;border-color:#fff}
+body.hc .a11y-group p,body.hc .a11y-note,body.hc .a11y-panel h2{color:#fff}
+body.hc .card .ico{color:#ffe066}
+body.hc .nav-tile h3,body.hc .card h3,body.hc h2,body.hc h3,body.hc p,body.hc li,body.hc td,body.hc .lead,body.hc .muted{color:#fff}
+body.hc .card:hover{background:#0a0a0a}
+body.hc .site-nav a{color:#ffe066}
+body.hc .site-nav a[aria-current="page"]{background:#000;color:#ffe066;box-shadow:inset 0 -3px 0 0 #ffe066}
+body.hc .hero-banner img{filter:contrast(1.05)}
+
 /* الوضع الهادي */
 body.calm *,body.calm *::before,body.calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 body.calm .card:hover,body.calm .btn:hover{transform:none;box-shadow:var(--shadow)}
