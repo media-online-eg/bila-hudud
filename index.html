@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة تعليمية بلا حدود — تعلّم لكل فئة، مجانًا</title>
+<meta name="description" content="منصة تعليمية عربية مجانية للطلاب وأولياء الأمور والمعلمين وذوي الهمم وضعاف البصر: مصادر رسمية، أدوات جاهزة، ووصول شامل مبني من أول شاشة.">
+<meta name="theme-color" content="#0e6b5e">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى الرئيسي</a>
+
+<div class="strip">
+  <div class="wrap">
+    <span><i>●</i> مجانية بالكامل</span>
+    <span><i>●</i> بدون تسجيل ولا بيانات شخصية</span>
+    <span><i>●</i> تعمل على الموبايل والتابلت</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path d="M14 44V26a3 3 0 0 1 3-3h11a4 4 0 0 1 4 4v20a4 4 0 0 0-4-4H14z" fill="#fbf1de"/>
+          <path d="M50 44V26a3 3 0 0 0-3-3H36a4 4 0 0 0-4 4v20a4 4 0 0 1 4-4h14z" fill="#fff"/>
+          <circle cx="32" cy="20" r="4" fill="#a9711a"/>
+        </svg>
+      </span>
+      <span class="bt">
+        <span class="t1">منصة تعليمية بلا حدود</span>
+        <span class="t2">تعلّم لكل فئة، مجانًا وبدون تسجيل</span>
+      </span>
+    </a>
+    <div class="head-actions">
+      <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel">
+        <span aria-hidden="true">◍</span> الوصول الشامل
+      </button>
+      <button class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="siteNav">القائمة</button>
+    </div>
+    <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="students.html">للطلاب</a></li>
+        <li><a href="parents.html">لأولياء الأمور</a></li>
+        <li><a href="teachers.html">للمعلمين</a></li>
+        <li><a href="inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        <li><a href="resources.html">مكتبة المصادر</a></li>
+        <li><a href="feedback.html">رأيك يهمنا</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="a11y-panel" id="a11yPanel" role="region" aria-label="أدوات الوصول الشامل">
+    <div class="wrap">
+      <h2><span aria-hidden="true">◍</span> أدوات الوصول الشامل</h2>
+      <div class="a11y-grid">
+        <div class="a11y-group">
+          <p>حجم الخط</p>
+          <div class="fs-row">
+            <button type="button" data-fs-btn="1" aria-pressed="true">عادي</button>
+            <button type="button" data-fs-btn="2" aria-pressed="false">أكبر</button>
+            <button type="button" data-fs-btn="3" aria-pressed="false">كبير</button>
+            <button type="button" data-fs-btn="4" aria-pressed="false">كبير جدًا</button>
+          </div>
+        </div>
+        <div class="a11y-group">
+          <p>الألوان والحركة</p>
+          <button type="button" class="toggle" id="hcBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> تباين عالٍ</button>
+          <button type="button" class="toggle" id="calmBtn" aria-pressed="false" style="margin-top:8px"><span class="dot" aria-hidden="true"></span> وضع هادي بدون حركة</button>
+        </div>
+        <div class="a11y-group">
+          <p>القراءة الصوتية</p>
+          <button type="button" class="toggle" id="speakBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> <span class="lbl">قراءة الصفحة بصوت عالٍ</span></button>
+          <p class="a11y-note" style="margin-top:8px">بتشتغل بصوت المتصفح العربي على الموبايل والكمبيوتر.</p>
+        </div>
+        <div class="a11y-group">
+          <p>إعادة الضبط</p>
+          <button type="button" class="toggle" id="resetA11y"><span class="dot" aria-hidden="true"></span> رجّع الإعدادات الأصلية</button>
+          <p class="a11y-note" style="margin-top:8px">كل الإعدادات بتتحفظ على جهازك، ومفيش بيانات بتخرج من المتصفح.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="kicker">منصة مستقلة لكل مدرسة ولكل بيت</span>
+        <h1>التعلّم مش محتاج ميزانية، محتاج مكان يوصلك بيه.</h1>
+        <p class="lead">منصة تعليمية عربية مجانية، فيها قسم لكل فئة بكلامها: الطلاب، أولياء الأمور، المعلمون، وذوو الهمم وضعاف البصر. مصادر رسمية موثّقة، وأدوات جاهزة تشتغل من غير تسجيل.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#for-everyone">اختار قسمك</a>
+          <a class="btn ghost" href="inclusion.html">ذوو الهمم وضعاف البصر</a>
+        </div>
+        <ul class="hero-tags">
+          <li>مصادر رسمية</li>
+          <li>أداة كشف درجات</li>
+          <li>مخطط مذاكرة</li>
+          <li>قراءة صوتية</li>
+          <li>بدون إعلانات</li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 420 300" role="img" aria-label="رسم توضيحي: كتاب مفتوح وحوله أربع دوائر ترمز للطلاب وأولياء الأمور والمعلمين وذوي الهمم">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0e6b5e"/><stop offset="1" stop-color="#0a4f45"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="420" height="300" rx="22" fill="#f4f9f7"/>
+          <circle cx="210" cy="150" r="96" fill="#e7f2ef"/>
+          <path d="M120 190V120a10 10 0 0 1 10-10h60a20 20 0 0 1 20 20v70a22 22 0 0 0-22-14h-58a10 10 0 0 0-10 10z" fill="#fff" stroke="#0e6b5e" stroke-width="4"/>
+          <path d="M300 190V120a10 10 0 0 0-10-10h-60a20 20 0 0 0-20 20v70a22 22 0 0 1 22-14h58a10 10 0 0 1 10 10z" fill="#fff" stroke="#0e6b5e" stroke-width="4"/>
+          <line x1="210" y1="110" x2="210" y2="186" stroke="#a9711a" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="92" cy="86" r="26" fill="url(#g1)"/>
+          <circle cx="328" cy="86" r="26" fill="#a9711a"/>
+          <circle cx="92" cy="228" r="26" fill="#1b6ca8"/>
+          <circle cx="328" cy="228" r="26" fill="#0e6b5e"/>
+          <circle cx="92" cy="86" r="9" fill="#fff"/>
+          <circle cx="328" cy="86" r="9" fill="#fff"/>
+          <circle cx="92" cy="228" r="9" fill="#fff"/>
+          <circle cx="328" cy="228" r="9" fill="#fff"/>
+          <text x="210" y="286" text-anchor="middle" font-family="Cairo, sans-serif" font-size="15" fill="#4c5d69">كل فئة ليها مكانها هنا</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="for-everyone">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">قسم لكل فئة</span>
+        <h2>اختار القسم اللي يخصك</h2>
+        <p class="lead">كل قسم مكتوب بلغة أهله: خطوات عملية قصيرة، وأدوات تشتغل من غير تحميل ولا حساب.</p>
+      </div>
+      <div class="grid cols-4">
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0a4f45" stroke-width="2"><path d="M4 6h7v13H4zM13 6h7v13h-7z"/></svg></div>
+          <h3>للطلاب</h3>
+          <p>خطة مذاكرة تتولّد في ثانية، وطريقة مراجعة مجرّبة، ومصادر رسمية لكل مادة.</p>
+          <a class="more" href="students.html">ادخل قسم الطلاب</a>
+        </article>
+        <article class="card accent-gold">
+          <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7d5210" stroke-width="2"><path d="M12 21s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 12c0 4.7-7 9-7 9z"/></svg></div>
+          <h3>لأولياء الأمور</h3>
+          <p>إزاي تتابع ابنك من غير ضغط، وعلامات تحتاج تدخّل، ودليل كامل لوالدي الطفل من ذوي الهمم.</p>
+          <a class="more" href="parents.html">ادخل قسم أولياء الأمور</a>
+        </article>
+        <article class="card accent-sky">
+          <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#003f70" stroke-width="2"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg></div>
+          <h3>للمعلمين</h3>
+          <p>حوّل درجات إكسل لكشف جاهز للطباعة في دقايق، وأفكار تقييم ومصادر تعليمية.</p>
+          <a class="more" href="teachers.html">ادخل قسم المعلمين</a>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0a4f45" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div>
+          <h3>ذوو الهمم وضعاف البصر</h3>
+          <p>أدوات الوصول الشامل بشرح مبسّط، ودليل قراءة سهلة، ودليل للأسرة خطوة بخطوة.</p>
+          <a class="more" href="inclusion.html">ادخل القسم الرئيسي</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">أدوات جاهزة الآن</span>
+        <h2>أدوات بتوفّر وقتك من أول استخدام</h2>
+        <p class="lead">كل أداة بتشتغل جوه الصفحة نفسها، بدون تحميل برنامج وبدون رفع أي ملف على سيرفر.</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="card">
+          <h3>كشف الدرجات من إكسل</h3>
+          <p>تنسخ الجدول من إكسل وتلصقه، الأداة تجهّز كشف مرتب بالمجاميع وجاهز للطباعة باسم الصف والمادة.</p>
+          <a class="more" href="teachers.html#tool">افتح الأداة</a>
+        </article>
+        <article class="card">
+          <h3>مخطط المذاكرة الأسبوعي</h3>
+          <p>اكتب موادك وعدد الأيام وساعات المذاكرة، وتطلع لك خطة بحصص ٤٠ دقيقة وراحة ١٠ دقايق.</p>
+          <a class="more" href="students.html#planner">افتح المخطط</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="panel soft split">
+        <div>
+          <span class="kicker">القسم الرئيسي</span>
+          <h2>الوصول الشامل مش إضافة، هو الأساس</h2>
+          <p>زر «الوصول الشامل» موجود في أول الشاشة على كل صفحة، وفيه: تكبير الخط على أربع درجات، تباين عالٍ، وضع هادي بدون حركة، وقراءة صوتية للصفحة.</p>
+          <ul class="ticks">
+            <li>كل الصور ليها وصف نصي.</li>
+            <li>ترتيب العناوين صحيح لبرامج قارئ الشاشة.</li>
+            <li>رابط «تخطَّ إلى المحتوى» أول عنصر في الصفحة.</li>
+            <li>كل زر ووصلة مساحته ٤٤ بكسل على الأقل.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="easy-read">
+            <h3>بكلام بسيط</h3>
+            <ul>
+              <li>تقدر تكبّر الخط لو مش شايف كويس.</li>
+              <li>تقدر تخلي الألوان أوضح.</li>
+              <li>تقدر تسمع الصفحة بصوت عالٍ.</li>
+              <li>تقدر توقف الحركة لو بتضايقك.</li>
+              <li>كل حاجة مجانية وبدون تسجيل.</li>
+            </ul>
+          </div>
+          <p style="margin-top:16px"><a class="btn" href="inclusion.html">شوف القسم كامل</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">آخر الإضافات</span>
+        <h2>اللي اتضاف في المنصة</h2>
+      </div>
+      <ul class="news-list">
+        <li><span class="tag">جديد</span><div><strong>مكتبة المصادر الرسمية</strong><p class="muted" style="margin:4px 0 0">روابط وزارة التربية والتعليم الرسمية للطلاب والمعلمين، وكل رابط متأكد إنه بيفتح.</p></div></li>
+        <li><span class="tag">جديد</span><div><strong>أداة كشف الدرجات</strong><p class="muted" style="margin:4px 0 0">لصق من إكسل → كشف مرتب بالمجاميع → طباعة، في دقيقة.</p></div></li>
+        <li><span class="tag">جديد</span><div><strong>مخطط المذاكرة الأسبوعي</strong><p class="muted" style="margin:4px 0 0">خطة بحصص قصيرة وراحات، على قد الأيام اللي عندك.</p></div></li>
+        <li><span class="tag">جديد</span><div><strong>دليل الأسرة لذوي الهمم</strong><p class="muted" style="margin:4px 0 0">خطوات يومية للأسرة، وإزاي تطلب حق ابنك من المدرسة.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="feedback">
+        <div>
+          <h2>رأيك يهمنا</h2>
+          <p>المنصة دي بتتبني بالملاحظات. لو لقيت حاجة ناقصة أو صعبة في الاستخدام، اكتبها هنا وهتوصلنا على بريد المنصة.</p>
+          <p style="font-size:.9rem">مش لازم تكتب اسمك. ومش بنطلب أي بيانات شخصية.</p>
+        </div>
+        <form id="fbForm" novalidate>
+          <div class="field">
+            <label for="fbName">الاسم (اختياري)</label>
+            <input type="text" id="fbName" name="name" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="fbKind">نوع الملاحظة</label>
+            <select id="fbKind" name="kind">
+              <option>اقتراح</option>
+              <option>مشكلة في الاستخدام</option>
+              <option>محتوى محتاج تصحيح</option>
+              <option>شكر</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fbText">الرسالة</label>
+            <textarea id="fbText" name="message" required></textarea>
+          </div>
+          <button class="btn gold" type="submit" id="fbSend">إرسال الملاحظة</button>
+          <div class="msg" id="fbMsg" role="status" aria-live="polite"></div>
+          <p style="font-size:.85rem;margin-top:10px"><a href="feedback.html" style="color:#fff;text-decoration:underline">صفحة رأيك يهمنا فيها تفاصيل أكثر</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>منصة تعليمية بلا حدود</h3>
+        <p style="font-size:.92rem">منصة تعليمية عربية مجانية، لكل فئات المجتمع المدرسي، تعمل بدون تسجيل وبدون إعلانات.</p>
+      </div>
+      <div>
+        <h3>الأقسام</h3>
+        <ul>
+          <li><a href="students.html">للطلاب</a></li>
+          <li><a href="parents.html">لأولياء الأمور</a></li>
+          <li><a href="teachers.html">للمعلمين</a></li>
+          <li><a href="inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <ul>
+          <li><a href="resources.html">مكتبة المصادر الرسمية</a></li>
+          <li><a href="feedback.html">رأيك يهمنا</a></li>
+          <li><a href="index.html">الرئيسية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> منصة تعليمية بلا حدود — مشروع تعليمي مجاني.</span>
+      <span>إعداد: أشرف السيد الطاهر — أخصائي تكنولوجيا التعليم</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
