@@ -298,3 +298,10 @@ details p{margin:10px 0 0;color:var(--muted)}
 .a11y-btn svg{flex:0 0 auto}
 .card .ico svg{display:block}
 @media (max-width:720px){.brand .mark{width:42px;height:42px;flex:0 0 42px}.brand .mark img{width:40px;height:40px}}
+
+/* كروت التنقل بين الفئات: بدون شعارات */
+.nav-tile{text-decoration:none!important;color:inherit;padding:22px;gap:6px}
+.nav-tile h3{margin:0 0 6px;font-size:1.08rem}
+.nav-tile .more{font-size:.92rem;color:var(--teal-2)}
+.nav-tile .ico{margin-bottom:10px}
+.nav-tile:hover h3{color:var(--teal-2)}
