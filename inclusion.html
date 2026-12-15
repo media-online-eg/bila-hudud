@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ذوو الهمم وضعاف البصر — منصة تعليمية بلا حدود</title>
+<meta name="description" content="أدوات الوصول الشامل بشرح مبسّط، ودليل قراءة سهلة، ودليل للأسرة، في منصة تعليمية مجانية.">
+<meta name="theme-color" content="#0e6b5e">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى الرئيسي</a>
+
+<div class="strip">
+  <div class="wrap">
+    <span><i>●</i> مجانية بالكامل</span>
+    <span><i>●</i> بدون تسجيل ولا بيانات شخصية</span>
+    <span><i>●</i> تعمل على الموبايل والتابلت</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path d="M14 44V26a3 3 0 0 1 3-3h11a4 4 0 0 1 4 4v20a4 4 0 0 0-4-4H14z" fill="#fbf1de"/>
+          <path d="M50 44V26a3 3 0 0 0-3-3H36a4 4 0 0 0-4 4v20a4 4 0 0 1 4-4h14z" fill="#fff"/>
+          <circle cx="32" cy="20" r="4" fill="#a9711a"/>
+        </svg>
+      </span>
+      <span class="bt">
+        <span class="t1">منصة تعليمية بلا حدود</span>
+        <span class="t2">تعلّم لكل فئة، مجانًا وبدون تسجيل</span>
+      </span>
+    </a>
+    <div class="head-actions">
+      <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel">
+        <span aria-hidden="true">◍</span> الوصول الشامل
+      </button>
+      <button class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="siteNav">القائمة</button>
+    </div>
+    <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="students.html">للطلاب</a></li>
+        <li><a href="parents.html">لأولياء الأمور</a></li>
+        <li><a href="teachers.html">للمعلمين</a></li>
+        <li><a href="inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        <li><a href="resources.html">مكتبة المصادر</a></li>
+        <li><a href="feedback.html">رأيك يهمنا</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="a11y-panel" id="a11yPanel" role="region" aria-label="أدوات الوصول الشامل">
+    <div class="wrap">
+      <h2><span aria-hidden="true">◍</span> أدوات الوصول الشامل</h2>
+      <div class="a11y-grid">
+        <div class="a11y-group">
+          <p>حجم الخط</p>
+          <div class="fs-row">
+            <button type="button" data-fs-btn="1" aria-pressed="true">عادي</button>
+            <button type="button" data-fs-btn="2" aria-pressed="false">أكبر</button>
+            <button type="button" data-fs-btn="3" aria-pressed="false">كبير</button>
+            <button type="button" data-fs-btn="4" aria-pressed="false">كبير جدًا</button>
+          </div>
+        </div>
+        <div class="a11y-group">
+          <p>الألوان والحركة</p>
+          <button type="button" class="toggle" id="hcBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> تباين عالٍ</button>
+          <button type="button" class="toggle" id="calmBtn" aria-pressed="false" style="margin-top:8px"><span class="dot" aria-hidden="true"></span> وضع هادي بدون حركة</button>
+        </div>
+        <div class="a11y-group">
+          <p>القراءة الصوتية</p>
+          <button type="button" class="toggle" id="speakBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> <span class="lbl">قراءة الصفحة بصوت عالٍ</span></button>
+          <p class="a11y-note" style="margin-top:8px">بتشتغل بصوت المتصفح العربي على الموبايل والكمبيوتر.</p>
+        </div>
+        <div class="a11y-group">
+          <p>إعادة الضبط</p>
+          <button type="button" class="toggle" id="resetA11y"><span class="dot" aria-hidden="true"></span> رجّع الإعدادات الأصلية</button>
+          <p class="a11y-note" style="margin-top:8px">كل الإعدادات بتتحفظ على جهازك، ومفيش بيانات بتخرج من المتصفح.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker">القسم الرئيسي</span>
+      <h1>ذوو الهمم وضعاف البصر: كل حاجة واضحة من أول شاشة</h1>
+      <p class="lead">الصفحة دي مكتوبة بشرح مبسّط، وفيها أدوات بتغيّر شكل الموقع نفسه عشان يناسب نظرك وسمعك وحركتك. مفيش حاجة مخبّية في قايمة صغيرة.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#tools">إزاي أستخدم أدوات الوصول</a>
+        <a class="btn ghost" href="#easy">اقرا الشرح المبسّط</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">أدوات الوصول الشامل</span>
+        <h2>أربع أدوات، وكل واحدة بخطوتين</h2>
+        <p class="lead">زر «الوصول الشامل» موجود فوق في أول الصفحة، جنب القائمة. اضغط عليه تظهر الأدوات، وكل اختيار بيتحفظ على جهازك.</p>
+      </div>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>١. تكبير الخط</h3>
+          <p>أربع درجات: عادي، أكبر، كبير، كبير جدًا. بتكبّر كل النصوص في الموقع، مش الصفحة بس.</p>
+          <ul class="ticks"><li>اضغط «الوصول الشامل».</li><li>اختار الدرجة اللي تريحك.</li></ul>
+        </div>
+        <div class="card accent-gold">
+          <h3>٢. تباين عالٍ</h3>
+          <p>يخلي الخلفية بيضاء والنص أسود، والحدود واضحة، وبيشيل الظلال والتدرجات اللي بتشتت النظر.</p>
+          <ul class="ticks"><li>اضغط «الوصول الشامل».</li><li>اضغط «تباين عالٍ».</li></ul>
+        </div>
+        <div class="card accent-sky">
+          <h3>٣. القراءة الصوتية</h3>
+          <p>بتسمع محتوى الصفحة بصوت عالٍ بلغة عربية. مفيدة لضعاف البصر وللطلاب اللي بيستوعبوا بالسمع أكتر.</p>
+          <ul class="ticks"><li>اضغط «الوصول الشامل».</li><li>اضغط «قراءة الصفحة بصوت عالٍ»، ولو عايز توقف اضغط تاني.</li></ul>
+        </div>
+        <div class="card">
+          <h3>٤. وضع هادي</h3>
+          <p>بيوقف كل الحركة والانتقالات في الموقع. مفيد لو الحركة بتشتتك أو بتسبب لك دوار.</p>
+          <ul class="ticks"><li>اضغط «الوصول الشامل».</li><li>اضغط «وضع هادي بدون حركة».</li></ul>
+        </div>
+      </div>
+      <div class="panel soft" style="margin-top:22px">
+        <h3>لو بتستخدم قارئ شاشة أو الكيبورد</h3>
+        <ul class="ticks">
+          <li>أول عنصر في الصفحة رابط «تخطَّ إلى المحتوى الرئيسي».</li>
+          <li>تقدر توصل لكل زر ووصلة بمفتاح Tab، وعلامة واضحة بتوريك مكانك.</li>
+          <li>العناوين مرتبة من H1 لـ H2 لـ H3، وكل صورة ليها وصف نصي.</li>
+          <li>كل زر ووصلة مساحته ٤٤ بكسل على الأقل عشان يبقى سهل اللمس.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="easy" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head"><span class="kicker">قراءة سهلة</span><h2>الشرح بكلام بسيط</h2></div>
+      <div class="easy-read">
+        <h3>إيه اللي تقدر تعمله في الموقع ده؟</h3>
+        <ul>
+          <li>تكبّر الخط لو مش شايف كويس.</li>
+          <li>تخلّي الألوان أوضح لو النص باهت.</li>
+          <li>تسمع الصفحة بصوت عالٍ بدل ما تقرا.</li>
+          <li>توقف الحركة لو بتضايقك.</li>
+          <li>تقرا مصادر رسمية من غير إعلانات.</li>
+          <li>تبعت ملاحظتك على بريد المنصة.</li>
+        </ul>
+        <p style="margin-top:18px;font-size:1.05rem"><strong>كل ده مجاني. ومش محتاج تسجّل ولا تكتب اسمك.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="grid cols-2">
+        <div class="panel">
+          <span class="kicker">للأسرة</span>
+          <h2>دليل الأسرة خطوة بخطوة</h2>
+          <ol class="steps">
+            <li><strong>اعرف احتياج ابنك بالاسم</strong>: مش «بطيء»، لكن «بيحتاج وقت أطول في القراءة» أو «بيحتاج خط كبير». الوصف الدقيق بيوصلك لحل.</li>
+            <li><strong>اطلب جلسة مع المدرسة</strong> واكتب قبلها ٣ نقاط بس: إيه اللي بيصعب عليه، وإيه اللي بيساعده، وإيه اللي محتاجه من المدرسة.</li>
+            <li><strong>اتفق على خطة مكتوبة</strong> فيها التعديلات المطلوبة ومواعيد مراجعتها.</li>
+            <li><strong>تابع كل شهر</strong> بسؤال واحد: هل الخطة شغالة؟ وإيه اللي محتاج تغيير؟</li>
+            <li><strong>درّب ابنك على أدوات الموقع دي</strong> بنفسه، عشان يبقى مستقل في المذاكرة.</li>
+          </ol>
+        </div>
+        <div class="panel gold">
+          <h2>مصادر رسمية للدعم</h2>
+          <p>منصة التعليم الإلكتروني بوزارة التربية والتعليم فيها قسم مخصص لذوي الاحتياجات الخاصة، وتقدر تدخل عليه من هنا:</p>
+          <p><a class="btn" href="https://moe.gov.eg/elearningenterypage/" target="_blank" rel="noopener">منصة التعليم الإلكتروني</a></p>
+          <p style="margin-top:14px">ولكل المنصات الرسمية (مدرستنا، البث المباشر، بوابة التعليم الإلكتروني) في صفحة واحدة:</p>
+          <p><a class="btn ghost" href="resources.html">مكتبة المصادر</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="feedback">
+        <div>
+          <h2>رأيك يهمنا</h2>
+          <p>قولنا إيه اللي ناقص أو صعب، وهنعدّله. الملاحظة بتوصل على بريد المنصة مباشرة.</p>
+        </div>
+        <form id="fbForm" novalidate>
+          <div class="field"><label for="fbName">الاسم (اختياري)</label><input type="text" id="fbName" name="name"></div>
+          <div class="field"><label for="fbKind">نوع الملاحظة</label>
+            <select id="fbKind" name="kind"><option>اقتراح</option><option>مشكلة في الاستخدام</option><option>محتوى محتاج تصحيح</option><option>شكر</option></select>
+          </div>
+          <div class="field"><label for="fbText">الرسالة</label><textarea id="fbText" name="message" required></textarea></div>
+          <button class="btn gold" type="submit" id="fbSend">إرسال الملاحظة</button>
+          <div class="msg" id="fbMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>منصة تعليمية بلا حدود</h3>
+        <p style="font-size:.92rem">منصة تعليمية عربية مجانية، لكل فئات المجتمع المدرسي، تعمل بدون تسجيل وبدون إعلانات.</p>
+      </div>
+      <div>
+        <h3>الأقسام</h3>
+        <ul>
+          <li><a href="students.html">للطلاب</a></li>
+          <li><a href="parents.html">لأولياء الأمور</a></li>
+          <li><a href="teachers.html">للمعلمين</a></li>
+          <li><a href="inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <ul>
+          <li><a href="resources.html">مكتبة المصادر الرسمية</a></li>
+          <li><a href="feedback.html">رأيك يهمنا</a></li>
+          <li><a href="index.html">الرئيسية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> منصة تعليمية بلا حدود — مشروع تعليمي مجاني.</span>
+      <span>إعداد: أشرف السيد الطاهر — أخصائي تكنولوجيا التعليم</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
