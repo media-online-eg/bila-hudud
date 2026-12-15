@@ -40,6 +40,9 @@
       </span>
     </a>
     <div class="head-actions">
+      <button class="a11y-btn install-btn" id="installBtn" type="button" hidden aria-label="ثبّت التطبيق" aria-haspopup="dialog" aria-controls="installHelp">
+        <span aria-hidden="true" style="display:inline-flex"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4 17.5V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1.5"/></svg></span> <span class="lbl">ثبّت التطبيق</span>
+      </button>
       <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel">
         <span aria-hidden="true" style="display:inline-flex"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.6" fill="currentColor" stroke="none"/><path d="M5 8.6h14"/><path d="M12 8.6v4.6"/><path d="M12 13.2 9.2 19.6"/><path d="M12 13.2 14.8 19.6"/></svg></span> الوصول الشامل
       </button>
@@ -214,5 +217,18 @@
 </footer>
 
 <script src="../assets/app.js"></script>
+
+<div class="install-dialog" id="installHelp" role="dialog" aria-modal="true" aria-labelledby="installHelpTitle" hidden>
+  <div class="install-card">
+    <h2 id="installHelpTitle">تثبيت المنصة كتطبيق على جهازك</h2>
+    <p id="installHelpLead">التثبيت بيخلي المنصة تفتح من أيقونة على الشاشة الرئيسية، وتشتغل من غير نت بعد أول زيارة.</p>
+    <ul class="ticks" id="installHelpSteps">
+      <li><strong>أندرويد (كروم):</strong> من قايمة المتصفح ⋮ اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</li>
+      <li><strong>آيفون وآيباد (سفاري):</strong> من زرار المشاركة اختار «إضافة إلى الشاشة الرئيسية».</li>
+      <li><strong>ويندوز وماك (كروم أو إيدج):</strong> من أيقونة التثبيت في شريط العنوان، أو من القايمة اختار «تثبيت».</li>
+    </ul>
+    <button type="button" class="btn" id="installHelpClose">تمام</button>
+  </div>
+</div>
 </body>
 </html>
