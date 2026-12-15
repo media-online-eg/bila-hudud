@@ -323,3 +323,29 @@ details p{margin:10px 0 0;color:var(--muted)}
 .form-shell{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:8px;box-shadow:var(--shadow)}
 .a11y-btn svg{flex:0 0 auto}
 .card .ico svg{display:block}
+
+/* فهرس الدروس: تصفية ومواد */
+.lesson-filters{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:6px 0 26px}
+.lf-row{display:flex;gap:14px;flex-wrap:wrap}
+.lf-field{display:flex;flex-direction:column;gap:6px;flex:1 1 220px}
+.lf-field label{font-weight:700;font-size:.94rem;color:var(--ink)}
+.lf-field input,.lf-field select{font:inherit;padding:10px 12px;border:1px solid #b9cbe8;border-radius:12px;background:#fff;color:var(--ink);min-height:44px;width:100%}
+.lf-subjects{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font:inherit;font-size:.9rem;font-weight:700;background:#fff;border:1px solid #b9cbe8;color:#0b3d91;border-radius:999px;padding:9px 15px;min-height:44px;cursor:pointer}
+.chip span{opacity:.75;font-size:.82em;margin-inline-start:4px}
+.chip.is-on{background:#0b3d91;color:#fff;border-color:#0b3d91}
+.chip:focus-visible,.lf-field input:focus-visible,.lf-field select:focus-visible{outline:3px solid #0b3d91;outline-offset:2px}
+.lf-count{margin:12px 0 0;font-size:.92rem}
+.subject-block{margin-top:36px;padding:0}
+.subject-block>h2{font-size:1.5rem;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.lesson-card h3 a{color:inherit;text-decoration:none}
+.lesson-card h3 a:hover{text-decoration:underline}
+body.hc .lesson-filters,body.hc .chip,body.hc .lf-field input,body.hc .lf-field select{background:#000;color:#fff;border:2px solid #fff}
+body.hc .chip.is-on{background:#ffe066;color:#000;border-color:#ffe066}
+body.hc .subject-block>h2{border-bottom:2px solid #fff;color:#fff}
+body.hc .lf-field label{color:#fff}
+@media (max-width:720px){
+  .lesson-filters{padding:14px}
+  .lf-field{flex:1 1 100%}
+  .chip{font-size:.86rem;padding:8px 12px}
+}
