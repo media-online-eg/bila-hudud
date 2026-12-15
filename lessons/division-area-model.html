@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>القسمة بنموذج المساحة — منصة تعليمية بلا حدود</title>
+<meta name="description" content="طريقة بتحوّل القسمة لمسألة مستطيل، وتخليك تشوف ليه الناتج صح، مش بس تحفظ الخطوات.">
+<meta name="theme-color" content="#0e6b5e">
+<link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى الرئيسي</a>
+
+<div class="strip">
+  <div class="wrap">
+    <span><i>●</i> مجانية بالكامل</span>
+    <span><i>●</i> بدون تسجيل ولا بيانات شخصية</span>
+    <span><i>●</i> تعمل على الموبايل والتابلت</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html">
+      <span class="mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path d="M14 44V26a3 3 0 0 1 3-3h11a4 4 0 0 1 4 4v20a4 4 0 0 0-4-4H14z" fill="#fbf1de"/>
+          <path d="M50 44V26a3 3 0 0 0-3-3H36a4 4 0 0 0-4 4v20a4 4 0 0 1 4-4h14z" fill="#fff"/>
+          <circle cx="32" cy="20" r="4" fill="#a9711a"/>
+        </svg>
+      </span>
+      <span class="bt">
+        <span class="t1">منصة تعليمية بلا حدود</span>
+        <span class="t2">تعلّم لكل فئة، مجانًا وبدون تسجيل</span>
+      </span>
+    </a>
+    <div class="head-actions">
+      <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel">
+        <span aria-hidden="true">◍</span> الوصول الشامل
+      </button>
+      <button class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="siteNav">القائمة</button>
+    </div>
+    <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="../index.html">الرئيسية</a></li>
+        <li><a href="../lessons.html">الدروس</a></li>
+        <li><a href="../students.html">للطلاب</a></li>
+        <li><a href="../parents.html">لأولياء الأمور</a></li>
+        <li><a href="../teachers.html">للمعلمين</a></li>
+        <li><a href="../inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        <li><a href="../resources.html">مكتبة المصادر</a></li>
+        <li><a href="../feedback.html">رأيك يهمنا</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="a11y-panel" id="a11yPanel" role="region" aria-label="أدوات الوصول الشامل">
+    <div class="wrap">
+      <h2><span aria-hidden="true">◍</span> أدوات الوصول الشامل</h2>
+      <div class="a11y-grid">
+        <div class="a11y-group">
+          <p>حجم الخط</p>
+          <div class="fs-row">
+            <button type="button" data-fs-btn="1" aria-pressed="true">عادي</button>
+            <button type="button" data-fs-btn="2" aria-pressed="false">أكبر</button>
+            <button type="button" data-fs-btn="3" aria-pressed="false">كبير</button>
+            <button type="button" data-fs-btn="4" aria-pressed="false">كبير جدًا</button>
+          </div>
+        </div>
+        <div class="a11y-group">
+          <p>الألوان والحركة</p>
+          <button type="button" class="toggle" id="hcBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> تباين عالٍ</button>
+          <button type="button" class="toggle" id="calmBtn" aria-pressed="false" style="margin-top:8px"><span class="dot" aria-hidden="true"></span> وضع هادي بدون حركة</button>
+        </div>
+        <div class="a11y-group">
+          <p>القراءة الصوتية</p>
+          <button type="button" class="toggle" id="speakBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> <span class="lbl">قراءة الصفحة بصوت عالٍ</span></button>
+          <p class="a11y-note" style="margin-top:8px">بتشتغل بصوت المتصفح العربي على الموبايل والكمبيوتر.</p>
+        </div>
+        <div class="a11y-group">
+          <p>إعادة الضبط</p>
+          <button type="button" class="toggle" id="resetA11y"><span class="dot" aria-hidden="true"></span> رجّع الإعدادات الأصلية</button>
+          <p class="a11y-note" style="margin-top:8px">كل الإعدادات بتتحفظ على جهازك، ومفيش بيانات بتخرج من المتصفح.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker">رياضيات · الصف الرابع الابتدائي · ٦ دقايق قراءة</span>
+      <h1>القسمة بنموذج المساحة</h1>
+      <p class="lead">طريقة بتحوّل القسمة لمسألة مستطيل، وتخليك تشوف ليه الناتج صح، مش بس تحفظ الخطوات.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="panel soft">
+        <h2>أهداف الدرس</h2>
+        <ul class="ticks"><li>تفهم إن القسمة ممكن تتحوّل لمساحة مستطيل.</li><li>تقسم العدد الكبير لأجزاء سهلة (مثل ٨٠ و١٦).</li><li>تتحقق من الناتج بالضرب.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>الشرح المكتوب</h2>
+      <p>لما نقسم ٩٦ على ٤، إحنا بنسأل سؤال واحد: «كام مرة ياخد الـ٤ عشان نوصل لـ٩٦؟». نموذج المساحة بيرسم السؤال ده على شكل مستطيل: <strong>مساحة المستطيل = ٩٦</strong>، و<strong>طوله = ٤</strong>، وإحنا بندور على <strong>عرضه</strong>.</p>
+      <p>المشكلة إن العرض مش رقم سهل في الأول. الحل إننا نقسّم المستطيل لمستطيلين صغيرين بأرقام سهلة، ونجمع في الآخر. اختار رقم قريب وسهل زي ٢٠، اضربه في ٤ يطلع ٨٠، فاضل ١٦. والـ١٦ ÷ ٤ = ٤. يبقى العرض ٢٠ + ٤ = ٢٤.</p>
+      <div class="panel gold">
+        <h3>مثال محلول: ٩٦ ÷ ٤</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">الجزء</th><th scope="col">المساحة</th><th scope="col">الطول</th><th scope="col">العرض</th></tr></thead>
+          <tbody>
+            <tr><td>الأول</td><td>٨٠</td><td>٤</td><td>٢٠</td></tr>
+            <tr><td>الثاني</td><td>١٦</td><td>٤</td><td>٤</td></tr>
+            <tr><td><strong>المجموع</strong></td><td><strong>٩٦</strong></td><td><strong>٤</strong></td><td><strong>٢٤</strong></td></tr>
+          </tbody>
+        </table></div>
+        <p style="margin:12px 0 0"><strong>التحقق:</strong> ٢٤ × ٤ = ٩٦. يبقى الناتج صح.</p>
+      </div>
+      <p>الطريقة دي مفيدة لأنها بتديك معنى للناتج، وبتخليك تقدر تحل قسمة كبيرة بأرقام صغيرة إنت متأكد منها.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>الرسم التوضيحي</h2>
+      <figure>
+        <svg viewBox="0 0 420 220" role="img" aria-labelledby="d1t d1d">
+          <title id="d1t">نموذج المساحة للقسمة ٩٦ ÷ ٤</title>
+          <desc id="d1d">مستطيل طوله ٤ مقسوم لجزأين: الجزء الأول مساحته ٨٠ وعرضه ٢٠، والجزء الثاني مساحته ١٦ وعرضه ٤، والمجموع ٢٤.</desc>
+          <rect x="30" y="40" width="240" height="60" fill="#e7f2ef" stroke="#0e6b5e" stroke-width="2"/>
+          <rect x="270" y="40" width="48" height="60" fill="#fbf1de" stroke="#a9711a" stroke-width="2"/>
+          <text x="150" y="76" text-anchor="middle" font-family="Cairo,sans-serif" font-size="16" fill="#0a4f45">المساحة ٨٠</text>
+          <text x="294" y="76" text-anchor="middle" font-family="Cairo,sans-serif" font-size="14" fill="#7d5210">١٦</text>
+          <text x="150" y="122" text-anchor="middle" font-family="Cairo,sans-serif" font-size="15" fill="#4c5d69">العرض ٢٠</text>
+          <text x="294" y="122" text-anchor="middle" font-family="Cairo,sans-serif" font-size="15" fill="#4c5d69">٤</text>
+          <text x="24" y="76" text-anchor="end" font-family="Cairo,sans-serif" font-size="14" fill="#4c5d69">٤</text>
+          <line x1="30" y1="18" x2="318" y2="18" stroke="#12232e" stroke-width="1.5" marker-start="url(#a1)" marker-end="url(#a1)"/>
+          <text x="174" y="14" text-anchor="middle" font-family="Cairo,sans-serif" font-size="14" fill="#12232e">المساحة الكلية ٩٦ = ٨٠ + ١٦</text>
+          <text x="174" y="190" text-anchor="middle" font-family="Cairo,sans-serif" font-size="16" fill="#0a4f45">إذن ٩٦ ÷ ٤ = ٢٠ + ٤ = ٢٤</text>
+        </svg>
+        <figcaption>رسم من إعداد المنصة يوضح نموذج المساحة للقسمة ٩٦ ÷ ٤.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>الفيديو</h2>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/F4rZ-SYD48A" title="Area Model in Division | Math | الصف الرابع الابتدائي" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <p class="muted" style="margin-top:12px;font-size:.9rem">الفيديو من <strong>قناة مدرستنا</strong> الرسمية التابعة لوزارة التربية والتعليم، وهو مش من إنتاج المنصة. لو مش ظاهر عندك، <a href="https://www.youtube.com/watch?v=F4rZ-SYD48A" target="_blank" rel="noopener">افتحه على يوتيوب</a>.</p>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>جرّب بنفسك</h2>
+      <details><summary>٧٢ ÷ ٣ يساوي كام؟ استخدم نموذج المساحة.</summary><p>٧٢ = ٦٠ + ١٢. والـ٦٠ ÷ ٣ = ٢٠، والـ١٢ ÷ ٣ = ٤. يبقى الناتج ٢٤. تحقق: ٢٤ × ٣ = ٧٢.</p></details><details><summary>لو مساحة مستطيل ١٢٠ وطوله ٥، إيه عرضه؟</summary><p>١٢٠ = ١٠٠ + ٢٠. والـ١٠٠ ÷ ٥ = ٢٠، والـ٢٠ ÷ ٥ = ٤. يبقى العرض ٢٤.</p></details><details><summary>ليه بنختار أرقام سهلة زي ٢٠ أو ١٠ في الأول؟</summary><p>لأن ضربها في المقسوم عليه بيطلع أرقام بنعرف نطرحها من غير غلط، فبنوصل للناتج بأمان بدل التخمين.</p></details>
+      <p class="muted" style="font-size:.9rem">حلّها بنفسك الأول قبل ما تفتح الإجابة.</p>
+      <div class="lesson-nav"><a class="btn ghost" href="../lessons.html">كل الدروس</a><a class="btn" href="chemical-changes.html">الدرس التالي: التغيرات الكيميائية</a></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>منصة تعليمية بلا حدود</h3>
+        <p style="font-size:.92rem">منصة تعليمية عربية مجانية، لكل فئات المجتمع المدرسي، تعمل بدون تسجيل وبدون إعلانات.</p>
+      </div>
+      <div>
+        <h3>الأقسام</h3>
+        <ul>
+          <li><a href="../students.html">للطلاب</a></li>
+          <li><a href="../parents.html">لأولياء الأمور</a></li>
+          <li><a href="../teachers.html">للمعلمين</a></li>
+          <li><a href="../inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <ul>
+          <li><a href="../resources.html">مكتبة المصادر الرسمية</a></li>
+          <li><a href="../feedback.html">رأيك يهمنا</a></li>
+          <li><a href="../index.html">الرئيسية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> منصة تعليمية بلا حدود — مشروع تعليمي مجاني.</span>
+      <span>إعداد: أشرف السيد الطاهر — أخصائي تكنولوجيا التعليم</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>
