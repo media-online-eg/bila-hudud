@@ -28,6 +28,7 @@ body{
 img,svg{max-width:100%}
 a{color:var(--teal);text-decoration:none}
 a:hover{text-decoration:underline}
+p a,li a,td a,figcaption a,details a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 :focus-visible{outline:3px solid #fde68a;outline-offset:3px;border-radius:8px}
 .wrap{max-width:1140px;margin:0 auto;padding:0 18px}
 .skip{position:absolute;right:12px;top:-80px;z-index:99;background:#0b3d91;color:#fff;padding:12px 22px;border-radius:0 0 14px 14px;font-weight:900;transition:top .15s}
