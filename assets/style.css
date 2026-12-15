@@ -275,3 +275,16 @@ body.calm .card:hover,body.calm .btn:hover{transform:none;box-shadow:var(--shado
   .tool-head{display:none}
   .tool-body{padding:0}
 }
+
+/* الدروس */
+.video{position:relative;padding-top:56.25%;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#000;box-shadow:var(--shadow)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+figure{margin:0}
+figure svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:10px}
+figcaption{font-size:.88rem;color:var(--muted);margin-top:10px;font-weight:600}
+.lesson-nav{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;margin-top:8px}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:14px 18px;margin-bottom:12px}
+details summary{cursor:pointer;font-weight:800;min-height:32px}
+details p{margin:10px 0 0;color:var(--muted)}
+.lesson-card .meta{display:flex;gap:8px;flex-wrap:wrap;font-size:.8rem;font-weight:800;color:var(--muted);margin-bottom:8px}
+.lesson-card .meta span{background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
