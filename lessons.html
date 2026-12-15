@@ -125,23 +125,36 @@
         <option value="الصف الرابع الابتدائي">الصف الرابع الابتدائي</option>
         <option value="الصف الخامس الابتدائي">الصف الخامس الابتدائي</option>
         <option value="لكل الفئات">لكل الفئات</option>
+        <option value="Grade 4">Grade 4</option>
+        <option value="الصف الرابع">الصف الرابع</option>
+        <option value="الصف الأول الابتدائي">الصف الأول الابتدائي</option>
       </select>
     </div>
   </div>
   <div class="lf-subjects" role="group" aria-label="تصفية بالمادة">
-    <button type="button" class="chip is-on" data-subject="" aria-pressed="true">كل المواد <span>8</span></button>
-    <button type="button" class="chip" data-subject="لغة عربية" aria-pressed="false">لغة عربية <span>1</span></button>
-    <button type="button" class="chip" data-subject="رياضيات" aria-pressed="false">رياضيات <span>1</span></button>
-    <button type="button" class="chip" data-subject="علوم" aria-pressed="false">علوم <span>2</span></button>
+    <button type="button" class="chip is-on" data-subject="" aria-pressed="true">كل المواد <span>16</span></button>
+    <button type="button" class="chip" data-subject="لغة عربية" aria-pressed="false">لغة عربية <span>2</span></button>
+    <button type="button" class="chip" data-subject="رياضيات" aria-pressed="false">رياضيات <span>3</span></button>
+    <button type="button" class="chip" data-subject="علوم" aria-pressed="false">علوم <span>3</span></button>
+    <button type="button" class="chip" data-subject="دراسات اجتماعية" aria-pressed="false">دراسات اجتماعية <span>1</span></button>
     <button type="button" class="chip" data-subject="تكنولوجيا وذكاء اصطناعي" aria-pressed="false">تكنولوجيا وذكاء اصطناعي <span>4</span></button>
+    <button type="button" class="chip" data-subject="English" aria-pressed="false">English <span>1</span></button>
+    <button type="button" class="chip" data-subject="حاسب آلي (تكنولوجيا المعلومات والاتصالات)" aria-pressed="false">حاسب آلي (تكنولوجيا المعلومات والاتصالات) <span>1</span></button>
+    <button type="button" class="chip" data-subject="التوكاتسو (أنشطة خاصة)" aria-pressed="false">التوكاتسو (أنشطة خاصة) <span>1</span></button>
   </div>
-  <p class="muted lf-count" id="lessonCount" role="status" aria-live="polite">8 دروس في 4 مواد</p>
+  <p class="muted lf-count" id="lessonCount" role="status" aria-live="polite">16 درس في 8 مواد</p>
 </div>
 
 <div id="lessonList">
   <section class="subject-block" data-subject="لغة عربية" aria-labelledby="subj-1">
     <h2 id="subj-1">لغة عربية</h2>
     <div class="grid cols-3">
+      <article class="card lesson-card" data-subject="لغة عربية" data-grade="الصف الرابع الابتدائي">
+        <div class="meta"><span>لغة عربية</span><span>الصف الرابع الابتدائي</span><span>الوحدة الأولى «أنا وحلمي»</span></div>
+        <h3><a href="lessons/arabic-word-types.html">أنواع الكلمة وعلامات الاسم</a></h3>
+        <p>الكلمة في العربي ثلاث أنواع بس: اسم، وفعل، وحرف. الدرس ده بيوريك إزاي تعرف نوع أي كلمة من علاماتها، مش بالتخمين.</p>
+        <a class="more" href="lessons/arabic-word-types.html">افتح الدرس</a>
+      </article>
       <article class="card lesson-card" data-subject="لغة عربية" data-grade="الصف الرابع الابتدائي">
         <div class="meta"><span>لغة عربية</span><span>الصف الرابع الابتدائي</span><span>٦ دقايق قراءة</span></div>
         <h3><a href="lessons/poem-vocabulary.html">إزاي تفهم كلمة جديدة في نص شعري</a></h3>
@@ -159,6 +172,18 @@
         <p>طريقة بتحوّل القسمة لمسألة مستطيل، وتخليك تشوف ليه الناتج صح، مش بس تحفظ الخطوات.</p>
         <a class="more" href="lessons/division-area-model.html">افتح الدرس</a>
       </article>
+      <article class="card lesson-card" data-subject="رياضيات" data-grade="الصف الرابع الابتدائي">
+        <div class="meta"><span>رياضيات</span><span>الصف الرابع الابتدائي</span><span>الوحدة الأولى: القيمة المكانية</span></div>
+        <h3><a href="lessons/math-place-value.html">القيمة المكانية للأعداد</a></h3>
+        <p>قيمة الرقم مش شكلها، قيمتها بتيجي من مكانها في العدد. الدرس ده بيخليك تقرأ أي عدد وتفكّه لمنازله.</p>
+        <a class="more" href="lessons/math-place-value.html">افتح الدرس</a>
+      </article>
+      <article class="card lesson-card" data-subject="رياضيات" data-grade="الصف الأول الابتدائي">
+        <div class="meta"><span>رياضيات</span><span>الصف الأول الابتدائي</span><span>الفصل الأول</span></div>
+        <h3><a href="lessons/math-g1-numbers-to-10.html">الأعداد حتى ١٠</a></h3>
+        <p>نعدّ، ونقارن، ونرتّب الأعداد من ١ لـ ١٠ — بأمثلة من حوالينا وبكلام بسيط.</p>
+        <a class="more" href="lessons/math-g1-numbers-to-10.html">افتح الدرس</a>
+      </article>
     </div>
   </section>
   <section class="subject-block" data-subject="علوم" aria-labelledby="subj-3">
@@ -170,6 +195,12 @@
         <p>إزاي تعرف إن حاجة اتغيرت كيميائيًا وطلعت منها مادة جديدة، وإيه الفرق بينها وبين التغير الفيزيائي.</p>
         <a class="more" href="lessons/chemical-changes.html">افتح الدرس</a>
       </article>
+      <article class="card lesson-card" data-subject="علوم" data-grade="الصف الرابع الابتدائي">
+        <div class="meta"><span>علوم</span><span>الصف الرابع الابتدائي</span><span>الفصل الأول</span></div>
+        <h3><a href="lessons/science-living-things.html">الطبيعة من حولنا: الكائنات الحية ومواطنها</a></h3>
+        <p>إزاي تفرّق بين الكائن الحي والشيء غير الحي، وليه كل كائن بيعيش في مكان معين؟ ده أول فصل في منهج العلوم.</p>
+        <a class="more" href="lessons/science-living-things.html">افتح الدرس</a>
+      </article>
       <article class="card lesson-card" data-subject="علوم" data-grade="الصف الخامس الابتدائي">
         <div class="meta"><span>علوم</span><span>الصف الخامس الابتدائي</span><span>٦ دقايق قراءة</span></div>
         <h3><a href="lessons/khamaseen-winds.html">رياح الخماسين</a></h3>
@@ -178,8 +209,19 @@
       </article>
     </div>
   </section>
-  <section class="subject-block" data-subject="تكنولوجيا وذكاء اصطناعي" aria-labelledby="subj-4">
-    <h2 id="subj-4">تكنولوجيا وذكاء اصطناعي</h2>
+  <section class="subject-block" data-subject="دراسات اجتماعية" aria-labelledby="subj-4">
+    <h2 id="subj-4">دراسات اجتماعية</h2>
+    <div class="grid cols-3">
+      <article class="card lesson-card" data-subject="دراسات اجتماعية" data-grade="الصف الرابع الابتدائي">
+        <div class="meta"><span>دراسات اجتماعية</span><span>الصف الرابع الابتدائي</span><span>الوحدة الأولى</span></div>
+        <h3><a href="lessons/social-directions.html">الأماكن والاتجاهات من حولنا</a></h3>
+        <p>الشمال والجنوب والشرق والغرب: إزاي تحدد اتجاهك في أي مكان من غير ما تحتاج تطبيق خرائط؟</p>
+        <a class="more" href="lessons/social-directions.html">افتح الدرس</a>
+      </article>
+    </div>
+  </section>
+  <section class="subject-block" data-subject="تكنولوجيا وذكاء اصطناعي" aria-labelledby="subj-5">
+    <h2 id="subj-5">تكنولوجيا وذكاء اصطناعي</h2>
     <div class="grid cols-3">
       <article class="card lesson-card" data-subject="تكنولوجيا وذكاء اصطناعي" data-grade="لكل الفئات">
         <div class="meta"><span>تكنولوجيا وذكاء اصطناعي</span><span>لكل الفئات</span><span>٧ دقايق قراءة</span></div>
@@ -204,6 +246,39 @@
         <h3><a href="lessons/digital-skills-teacher.html">المهارات الرقمية الأساسية للمعلم</a></h3>
         <p>ثلاث مهارات بتوفر ساعات كل أسبوع: مستند منظم، ملفات مسمّاة صح، وجدول درجات جاهز للطباعة.</p>
         <a class="more" href="lessons/digital-skills-teacher.html">افتح الدرس</a>
+      </article>
+    </div>
+  </section>
+  <section class="subject-block" data-subject="English" aria-labelledby="subj-6">
+    <h2 id="subj-6">English</h2>
+    <div class="grid cols-3">
+      <article class="card lesson-card" data-subject="English" data-grade="Grade 4">
+        <div class="meta"><span>English</span><span>Grade 4</span><span>Unit 1</span></div>
+        <h3><a href="lessons/english-five-senses.html">The Five Senses — الحواس الخمس</a></h3>
+        <p>In this lesson you learn the five senses, the body part for each sense, and how to talk about them in the present simple. الشرح بالعربي جنب كل جملة إنجليزي.</p>
+        <a class="more" href="lessons/english-five-senses.html">افتح الدرس</a>
+      </article>
+    </div>
+  </section>
+  <section class="subject-block" data-subject="حاسب آلي (تكنولوجيا المعلومات والاتصالات)" aria-labelledby="subj-7">
+    <h2 id="subj-7">حاسب آلي (تكنولوجيا المعلومات والاتصالات)</h2>
+    <div class="grid cols-3">
+      <article class="card lesson-card" data-subject="حاسب آلي (تكنولوجيا المعلومات والاتصالات)" data-grade="الصف الرابع">
+        <div class="meta"><span>حاسب آلي (تكنولوجيا المعلومات والاتصالات)</span><span>الصف الرابع</span><span>الوحدة الأولى</span></div>
+        <h3><a href="lessons/ict-computer-parts.html">أجهزة الحاسب ومكوناتها</a></h3>
+        <p>الكمبيوتر مش قطعة واحدة: وحدات إدخال، ومعالجة، وإخراج، وتخزين، وفوقيهم برامج. الدرس ده بيرتبهم في دماغك.</p>
+        <a class="more" href="lessons/ict-computer-parts.html">افتح الدرس</a>
+      </article>
+    </div>
+  </section>
+  <section class="subject-block" data-subject="التوكاتسو (أنشطة خاصة)" aria-labelledby="subj-8">
+    <h2 id="subj-8">التوكاتسو (أنشطة خاصة)</h2>
+    <div class="grid cols-3">
+      <article class="card lesson-card" data-subject="التوكاتسو (أنشطة خاصة)" data-grade="الصف الرابع">
+        <div class="meta"><span>التوكاتسو (أنشطة خاصة)</span><span>الصف الرابع</span><span>٦ دقايق قراءة</span></div>
+        <h3><a href="lessons/tokkatsu-class-discussion.html">التوكاتسو: المناقشة الصفية — نتفق على هدف الفصل</a></h3>
+        <p>التوكاتسو مش مادة امتحان. هو نشاط بيعلّمك تسمع، وتناقش، وتتفق مع زمايلك، وتوزّع أدوار — وده اللي هتعمله في الدرس ده.</p>
+        <a class="more" href="lessons/tokkatsu-class-discussion.html">افتح الدرس</a>
       </article>
     </div>
   </section>
