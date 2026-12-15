@@ -349,3 +349,18 @@ body.hc .lf-field label{color:#fff}
   .lf-field{flex:1 1 100%}
   .chip{font-size:.86rem;padding:8px 12px}
 }
+
+/* زرار تثبيت التطبيق ونافذة التعليمات */
+.install-btn{white-space:nowrap}
+.install-dialog{position:fixed;inset:0;background:rgba(4,14,35,.62);display:flex;align-items:center;justify-content:center;padding:18px;z-index:120}
+.install-dialog[hidden]{display:none}
+.install-card{background:#fff;border-radius:20px;padding:22px;max-width:520px;width:100%;box-shadow:0 18px 60px rgba(0,0,0,.28)}
+.install-card h2{font-size:1.25rem;margin-bottom:10px}
+.install-card ul{margin:0 0 16px}
+.install-card li{margin-bottom:8px}
+body.hc .install-card{background:#000;border:2px solid #fff}
+body.hc .install-card h2,body.hc .install-card p,body.hc .install-card li{color:#fff}
+@media (max-width:560px){
+  .install-btn .lbl{display:none}
+  .install-btn{padding:10px 12px}
+}
