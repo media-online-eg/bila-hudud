@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التغيرات الكيميائية — منصة تعليمية بلا حدود</title>
+<meta name="description" content="إزاي تعرف إن حاجة اتغيرت كيميائيًا وطلعت منها مادة جديدة، وإيه الفرق بينها وبين التغير الفيزيائي.">
+<meta name="theme-color" content="#0e6b5e">
+<link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى الرئيسي</a>
+
+<div class="strip">
+  <div class="wrap">
+    <span><i>●</i> مجانية بالكامل</span>
+    <span><i>●</i> بدون تسجيل ولا بيانات شخصية</span>
+    <span><i>●</i> تعمل على الموبايل والتابلت</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html">
+      <span class="mark" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path d="M14 44V26a3 3 0 0 1 3-3h11a4 4 0 0 1 4 4v20a4 4 0 0 0-4-4H14z" fill="#fbf1de"/>
+          <path d="M50 44V26a3 3 0 0 0-3-3H36a4 4 0 0 0-4 4v20a4 4 0 0 1 4-4h14z" fill="#fff"/>
+          <circle cx="32" cy="20" r="4" fill="#a9711a"/>
+        </svg>
+      </span>
+      <span class="bt">
+        <span class="t1">منصة تعليمية بلا حدود</span>
+        <span class="t2">تعلّم لكل فئة، مجانًا وبدون تسجيل</span>
+      </span>
+    </a>
+    <div class="head-actions">
+      <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel">
+        <span aria-hidden="true">◍</span> الوصول الشامل
+      </button>
+      <button class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="siteNav">القائمة</button>
+    </div>
+    <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="../index.html">الرئيسية</a></li>
+        <li><a href="../lessons.html">الدروس</a></li>
+        <li><a href="../students.html">للطلاب</a></li>
+        <li><a href="../parents.html">لأولياء الأمور</a></li>
+        <li><a href="../teachers.html">للمعلمين</a></li>
+        <li><a href="../inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        <li><a href="../resources.html">مكتبة المصادر</a></li>
+        <li><a href="../feedback.html">رأيك يهمنا</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="a11y-panel" id="a11yPanel" role="region" aria-label="أدوات الوصول الشامل">
+    <div class="wrap">
+      <h2><span aria-hidden="true">◍</span> أدوات الوصول الشامل</h2>
+      <div class="a11y-grid">
+        <div class="a11y-group">
+          <p>حجم الخط</p>
+          <div class="fs-row">
+            <button type="button" data-fs-btn="1" aria-pressed="true">عادي</button>
+            <button type="button" data-fs-btn="2" aria-pressed="false">أكبر</button>
+            <button type="button" data-fs-btn="3" aria-pressed="false">كبير</button>
+            <button type="button" data-fs-btn="4" aria-pressed="false">كبير جدًا</button>
+          </div>
+        </div>
+        <div class="a11y-group">
+          <p>الألوان والحركة</p>
+          <button type="button" class="toggle" id="hcBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> تباين عالٍ</button>
+          <button type="button" class="toggle" id="calmBtn" aria-pressed="false" style="margin-top:8px"><span class="dot" aria-hidden="true"></span> وضع هادي بدون حركة</button>
+        </div>
+        <div class="a11y-group">
+          <p>القراءة الصوتية</p>
+          <button type="button" class="toggle" id="speakBtn" aria-pressed="false"><span class="dot" aria-hidden="true"></span> <span class="lbl">قراءة الصفحة بصوت عالٍ</span></button>
+          <p class="a11y-note" style="margin-top:8px">بتشتغل بصوت المتصفح العربي على الموبايل والكمبيوتر.</p>
+        </div>
+        <div class="a11y-group">
+          <p>إعادة الضبط</p>
+          <button type="button" class="toggle" id="resetA11y"><span class="dot" aria-hidden="true"></span> رجّع الإعدادات الأصلية</button>
+          <p class="a11y-note" style="margin-top:8px">كل الإعدادات بتتحفظ على جهازك، ومفيش بيانات بتخرج من المتصفح.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker">علوم · الصف الرابع الابتدائي · ٧ دقايق قراءة</span>
+      <h1>التغيرات الكيميائية</h1>
+      <p class="lead">إزاي تعرف إن حاجة اتغيرت كيميائيًا وطلعت منها مادة جديدة، وإيه الفرق بينها وبين التغير الفيزيائي.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="panel soft">
+        <h2>أهداف الدرس</h2>
+        <ul class="ticks"><li>تفرّق بين التغير الكيميائي والتغير الفيزيائي.</li><li>تتعرف على علامات التغير الكيميائي.</li><li>تذكر أمثلة من حياتك اليومية.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>الشرح المكتوب</h2>
+      <p>التغير الكيميائي هو تغير بينتج عنه <strong>مادة جديدة</strong> مختلفة في خواصها عن المادة الأصلية. يعني مش مجرد تغير في الشكل أو الحالة، لكن حاجة جديدة اتكوّنت.</p>
+      <p>العلامات اللي بتقولك إن التغير كيميائي: تغير اللون، تصاعد غاز على شكل فقاعات، تكوّن راسب، انبعاث حرارة أو ضوء، وتغير الرائحة. مش شرط كل العلامات تظهر مع بعض؛ علامة واحدة واضحة بتكفي.</p>
+      <div class="panel gold">
+        <h3>مثال محلول: خل + بيكربونات الصوديوم</h3>
+        <p>لو حطيت بيكربونات الصوديوم (صودا الخبز) في خل، هتلاقي فقاعات كتير وارتفاع في درجة حرارة الإناء شوية. الفقاعات دي غاز ثاني أكسيد الكربون، وهو <strong>مادة جديدة</strong> مكانتش موجودة قبل الخلط.</p>
+        <p style="margin-bottom:0">ده تغير كيميائي، لأن الناتج مادة جديدة، ومش ممكن نرجّع الخل والصودا زي ما كانوا بمجرد إننا نسيبهم.</p>
+      </div>
+      <p>أما التغير الفيزيائي فبيغير الشكل أو الحالة بس، والمادة نفسها بتفضل هي هي. لو سيبت مكعب تلج يسيح، المادة لسه مياه، بس حالتها اتغيرت من صلب لسائل.</p>
+      <div class="table-wrap" style="margin-top:14px"><table>
+        <thead><tr><th scope="col">التغير</th><th scope="col">النوع</th><th scope="col">ليه؟</th></tr></thead>
+        <tbody>
+          <tr><td>صدأ الحديد</td><td>كيميائي</td><td>اتكوّنت مادة جديدة (أكسيد الحديد) بلون مختلف</td></tr>
+          <tr><td>احتراق ورقة</td><td>كيميائي</td><td>اتكوّن رماد وغازات وحرارة</td></tr>
+          <tr><td>إذابة السكر في الماء</td><td>فيزيائي</td><td>السكر لسه سكر، بس اتفرّق في الماء</td></tr>
+          <tr><td>تقطيع ورق</td><td>فيزيائي</td><td>الورق لسه ورق، بس بقى قطع أصغر</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>الرسم التوضيحي</h2>
+      <figure>
+        <svg viewBox="0 0 440 200" role="img" aria-labelledby="d2t d2d">
+          <title id="d2t">مقارنة بين تغير فيزيائي وتغير كيميائي</title>
+          <desc id="d2d">على اليمين مكعب تلج يتحول لماء، والمادة لسه مياه. على اليسار ورقة تحترق وتتحول لرماد ودخان، وهي مواد جديدة.</desc>
+          <rect x="240" y="30" width="180" height="140" rx="14" fill="#e8f1f9" stroke="#1b6ca8" stroke-width="2"/>
+          <rect x="20" y="30" width="180" height="140" rx="14" fill="#fbf1de" stroke="#a9711a" stroke-width="2"/>
+          <text x="330" y="56" text-anchor="middle" font-family="Cairo,sans-serif" font-size="15" fill="#003f70">تغير فيزيائي</text>
+          <text x="110" y="56" text-anchor="middle" font-family="Cairo,sans-serif" font-size="15" fill="#7d5210">تغير كيميائي</text>
+          <rect x="290" y="80" width="42" height="42" fill="#fff" stroke="#1b6ca8" stroke-width="2"/>
+          <path d="M300 150 q40 -26 74 0 z" fill="#cfe6f7" stroke="#1b6ca8" stroke-width="2"/>
+          <text x="330" y="105" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" fill="#003f70">تلج</text>
+          <text x="330" y="140" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" fill="#003f70">ماء</text>
+          <path d="M60 140 q30 -50 90 0 q-20 -16 -45 -8 q-25 8 -45 8z" fill="#e7dcc8" stroke="#7d5210" stroke-width="2"/>
+          <path d="M96 78 q10 -18 22 -24 M118 84 q14 -14 28 -16" stroke="#8d5d13" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <text x="110" y="164" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" fill="#7d5210">ورق ← رماد ودخان</text>
+        </svg>
+        <figcaption>رسم من إعداد المنصة: التغير الفيزيائي بيغيّر الحالة، والكيميائي بينتج مواد جديدة.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>الفيديو</h2>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/yaE6RTADcKU" title="التغيرات الكيميائية | الصف الرابع الابتدائي | العلوم" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <p class="muted" style="margin-top:12px;font-size:.9rem">الفيديو من <strong>قناة مدرستنا</strong> الرسمية التابعة لوزارة التربية والتعليم، وهو مش من إنتاج المنصة. لو مش ظاهر عندك، <a href="https://www.youtube.com/watch?v=yaE6RTADcKU" target="_blank" rel="noopener">افتحه على يوتيوب</a>.</p>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2>جرّب بنفسك</h2>
+      <details><summary>سيبت مكعب تلج في الشمس وساح. ده تغير إيه؟ وليه؟</summary><p>تغير فيزيائي، لأن المادة لسه مياه، واتغيرت حالتها من صلب لسائل بس.</p></details><details><summary>لو حطيت مسمار حديد في مكان رطب وظهر عليه لون بني. ده إيه؟</summary><p>تغير كيميائي، لأن الصدأ مادة جديدة (أكسيد الحديد) وخواصها مختلفة عن الحديد.</p></details><details><summary>إيه أسرع علامة تدور عليها في التجربة؟</summary><p>الفقاعات (تصاعد غاز) أو تغير اللون، لأنهم بيظهروا بسرعة وبيكونوا واضحين.</p></details>
+      <p class="muted" style="font-size:.9rem">حلّها بنفسك الأول قبل ما تفتح الإجابة.</p>
+      <div class="lesson-nav"><a class="btn ghost" href="../lessons.html">كل الدروس</a><a class="btn ghost" href="division-area-model.html">الدرس السابق: القسمة بنموذج المساحة</a><a class="btn" href="khamaseen-winds.html">الدرس التالي: رياح الخماسين</a></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>منصة تعليمية بلا حدود</h3>
+        <p style="font-size:.92rem">منصة تعليمية عربية مجانية، لكل فئات المجتمع المدرسي، تعمل بدون تسجيل وبدون إعلانات.</p>
+      </div>
+      <div>
+        <h3>الأقسام</h3>
+        <ul>
+          <li><a href="../students.html">للطلاب</a></li>
+          <li><a href="../parents.html">لأولياء الأمور</a></li>
+          <li><a href="../teachers.html">للمعلمين</a></li>
+          <li><a href="../inclusion.html">ذوو الهمم وضعاف البصر</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <ul>
+          <li><a href="../resources.html">مكتبة المصادر الرسمية</a></li>
+          <li><a href="../feedback.html">رأيك يهمنا</a></li>
+          <li><a href="../index.html">الرئيسية</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> منصة تعليمية بلا حدود — مشروع تعليمي مجاني.</span>
+      <span>إعداد: أشرف السيد الطاهر — أخصائي تكنولوجيا التعليم</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>
