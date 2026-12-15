@@ -75,15 +75,15 @@
     "slug": "english-five-senses",
     "title": "The Five Senses — الحواس الخمس",
     "subject": "English",
-    "grade": "Grade 4",
+    "grade": "الصف الرابع الابتدائي",
     "minutes": "Unit 1",
     "summary": "In this lesson you learn the five senses, the body part for each sense, and how to talk about them in the present simple. الشرح بالعربي جنب كل جملة إنجليزي."
   },
   {
     "slug": "ict-computer-parts",
     "title": "أجهزة الحاسب ومكوناتها",
-    "subject": "حاسب آلي (تكنولوجيا المعلومات والاتصالات)",
-    "grade": "الصف الرابع",
+    "subject": "حاسب وتكنولوجيا",
+    "grade": "الصف الرابع الابتدائي",
     "minutes": "الوحدة الأولى",
     "summary": "الكمبيوتر مش قطعة واحدة: وحدات إدخال، ومعالجة، وإخراج، وتخزين، وفوقيهم برامج. الدرس ده بيرتبهم في دماغك."
   },
@@ -122,8 +122,8 @@
   {
     "slug": "tokkatsu-class-discussion",
     "title": "التوكاتسو: المناقشة الصفية — نتفق على هدف الفصل",
-    "subject": "التوكاتسو (أنشطة خاصة)",
-    "grade": "الصف الرابع",
+    "subject": "التوكاتسو",
+    "grade": "الصف الرابع الابتدائي",
     "minutes": "٦ دقايق قراءة",
     "summary": "التوكاتسو مش مادة امتحان. هو نشاط بيعلّمك تسمع، وتناقش، وتتفق مع زمايلك، وتوزّع أدوار — وده اللي هتعمله في الدرس ده."
   }
