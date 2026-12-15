@@ -1,4 +1,5 @@
 {
+  "id": "/",
   "name": "منصة تعليمية بلا حدود",
   "short_name": "بلا حدود",
   "description": "منصة تعليمية عربية مجانية: دروس مكتوبة ومصوّرة، أدوات للمعلمين والطلاب، ووصول شامل.",
@@ -7,11 +8,20 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0b3d91",
   "theme_color": "#0b3d91",
+  "categories": ["education"],
   "icons": [
     {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
     {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {"src": "/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "الدروس", "short_name": "الدروس", "url": "/lessons.html", "icons": [{"src": "/icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "ذوو الهمم وضعاف البصر", "short_name": "ذوو الهمم", "url": "/inclusion.html", "icons": [{"src": "/icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "رأيك يهمنا", "short_name": "رأيك", "url": "/feedback.html", "icons": [{"src": "/icons/icon-192.png", "sizes": "192x192"}]}
   ]
 }
