@@ -242,50 +242,6 @@
     });
   }
 
-  /* ---------- رأيك يهمنا ---------- */
-  var fb = document.getElementById('fbForm');
-  if (fb) {
-    fb.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var msgEl = document.getElementById('fbMsg');
-      var btn = document.getElementById('fbSend');
-      var name = (document.getElementById('fbName').value || '').trim();
-      var kind = document.getElementById('fbKind').value;
-      var text = (document.getElementById('fbText').value || '').trim();
-      var mail = (document.getElementById('fbMail').value || '').trim();
-      if (text.length < 5) {
-        msgEl.className = 'msg err';
-        msgEl.textContent = 'اكتب ملاحظتك في جملة واحدة على الأقل.';
-        return;
-      }
-      btn.disabled = true;
-      btn.textContent = 'جاري الإرسال…';
-      fetch('https://formsubmit.co/ajax/AshrafEltaherofficial@outlook.com', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          'الاسم': name || 'بدون اسم',
-          'نوع الملاحظة': kind,
-          'الرسالة': text,
-          'البريد': mail || 'لم يُكتب',
-          '_subject': 'منصة تعليمية بلا حدود — ملاحظة جديدة',
-          '_template': 'table'
-        })
-      }).then(function (r) { return r.json(); }).then(function () {
-        msgEl.className = 'msg ok';
-        msgEl.textContent = 'وصلتنا ملاحظتك، شكرًا لك. هنقراها وناخد بها في التحديث الجاي.';
-        fb.reset();
-        btn.disabled = false;
-        btn.textContent = 'إرسال الملاحظة';
-      }).catch(function () {
-        msgEl.className = 'msg err';
-        msgEl.textContent = 'الإرسال ما نجحش. جرّب تاني، أو ابعتلنا على واتساب من الزر اللي تحت.';
-        btn.disabled = false;
-        btn.textContent = 'إرسال الملاحظة';
-      });
-    });
-  }
-
   var yr = document.getElementById('year');
   if (yr) yr.textContent = String(new Date().getFullYear());
 
