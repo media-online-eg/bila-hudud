@@ -27,7 +27,7 @@ var CORE = [
 ];
 
 /* LESSONS:START */
-var LESSONS = ["/lessons/division-area-model.html", "/lessons/chemical-changes.html", "/lessons/khamaseen-winds.html", "/lessons/poem-vocabulary.html", "/lessons/ai-basics.html", "/lessons/ai-study.html", "/lessons/digital-safety.html", "/lessons/digital-skills-teacher.html"];
+var LESSONS = ["/lessons/division-area-model.html", "/lessons/chemical-changes.html", "/lessons/khamaseen-winds.html", "/lessons/poem-vocabulary.html", "/lessons/ai-basics.html", "/lessons/ai-study.html", "/lessons/digital-safety.html", "/lessons/digital-skills-teacher.html", "/lessons/arabic-word-types.html", "/lessons/english-five-senses.html", "/lessons/ict-computer-parts.html", "/lessons/math-g1-numbers-to-10.html", "/lessons/math-place-value.html", "/lessons/science-living-things.html", "/lessons/social-directions.html", "/lessons/tokkatsu-class-discussion.html"];
 /* LESSONS:END */
 
 var CACHE = VERSION + '-core';
