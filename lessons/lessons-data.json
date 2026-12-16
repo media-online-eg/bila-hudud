@@ -2843,5 +2843,65 @@
     "minutes": "٥ دقايق قراءة",
     "summary": "استخدام تطبيقات التخزين السحابي في المزامنة والمشاركة الآمنة.",
     "meta": "درس حاسب للصف السادس: تطبيقات التخزين السحابي."
+  },
+  {
+    "slug": "english6-amazing-places-egypt",
+    "title": "Unit 1: Amazing Places in Egypt — أماكن مذهلة في مصر",
+    "subject": "إنجليزي",
+    "grade": "الصف السادس الابتدائي",
+    "unit": "Unit 1: Amazing places in Egypt",
+    "minutes": "٦ دقايق قراءة",
+    "summary": "كلمات الأماكن السياحية والمتاحف والشعاب المرجانية، وقاعدة المضارع البسيط (Present Simple) في وصف العادات والحقائق.",
+    "meta": "درس إنجليزي للصف السادس: Unit 1 Amazing Places in Egypt مع قاعدة Present Simple."
+  },
+  {
+    "slug": "english6-our-nature",
+    "title": "Unit 2: Our Nature — طبيعتنا",
+    "subject": "إنجليزي",
+    "grade": "الصف السادس الابتدائي",
+    "unit": "Unit 2: Our Nature",
+    "minutes": "٦ دقايق قراءة",
+    "summary": "مفردات النباتات والبيئة، وقاعدة المضارع المستمر (Present Continuous) لما بيحصل الآن.",
+    "meta": "درس إنجليزي للصف السادس: Unit 2 Our Nature مع قاعدة Present Continuous."
+  },
+  {
+    "slug": "english6-community-builders",
+    "title": "Unit 3: Community Builders — بنّاؤو المجتمع",
+    "subject": "إنجليزي",
+    "grade": "الصف السادس الابتدائي",
+    "unit": "Unit 3: Community Builders",
+    "minutes": "٦ دقايق قراءة",
+    "summary": "مهن وخدمات المجتمع، وأفعال المقدرة can / can't / able to.",
+    "meta": "درس إنجليزي للصف السادس: Unit 3 Community Builders مع can / can't / able to."
+  },
+  {
+    "slug": "english6-resources-around-us",
+    "title": "Unit 4: Resources Around Us — موارد حوالينا",
+    "subject": "إنجليزي",
+    "grade": "الصف السادس الابتدائي",
+    "unit": "Unit 4: Resources Around Us",
+    "minutes": "٦ دقايق قراءة",
+    "summary": "مفردات المواد والموارد، وأفعال النصح والإلزام should/shouldn't وmust/mustn't.",
+    "meta": "درس إنجليزي للصف السادس: Unit 4 Resources Around Us مع should وmust."
+  },
+  {
+    "slug": "english6-made-in-egypt",
+    "title": "Unit 5: Made in Egypt — صناعة مصرية",
+    "subject": "إنجليزي",
+    "grade": "الصف السادس الابتدائي",
+    "unit": "Unit 5: Made in Egypt",
+    "minutes": "٦ دقايق قراءة",
+    "summary": "مفردات المتاحف والمشروعات السياحية، وقاعدة الماضي البسيط (Past Simple).",
+    "meta": "درس إنجليزي للصف السادس: Unit 5 Made in Egypt مع Past Simple."
+  },
+  {
+    "slug": "english6-water-savers",
+    "title": "Unit 6: Water Savers — موفّرو المياه",
+    "subject": "إنجليزي",
+    "grade": "الصف السادس الابتدائي",
+    "unit": "Unit 6: Water Savers",
+    "minutes": "٦ دقايق قراءة",
+    "summary": "مفردات تسريب المياه، وقراءة قصة قصيرة: الشخصيات والأحداث والدرس المستفاد.",
+    "meta": "درس إنجليزي للصف السادس: Unit 6 Water Savers — قراءة قصة وتفاصيلها."
   }
 ]
