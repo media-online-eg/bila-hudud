@@ -80,6 +80,36 @@
       "source": "/poem-vocabulary.html",
       "destination": "/lessons/poem-vocabulary",
       "permanent": true
+    },
+    {
+      "source": "/disabilities",
+      "destination": "/special/disabilities",
+      "permanent": true
+    },
+    {
+      "source": "/disabilities.html",
+      "destination": "/special/disabilities",
+      "permanent": true
+    },
+    {
+      "source": "/blind",
+      "destination": "/special/blind",
+      "permanent": true
+    },
+    {
+      "source": "/blind.html",
+      "destination": "/special/blind",
+      "permanent": true
+    },
+    {
+      "source": "/hemam",
+      "destination": "/special",
+      "permanent": true
+    },
+    {
+      "source": "/hemam.html",
+      "destination": "/special",
+      "permanent": true
     }
   ]
 }
