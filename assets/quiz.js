@@ -4,7 +4,16 @@
   var $ = function (id) { return document.getElementById(id); };
   var DATA = null;
 
+  var TITLES = {};
+
   function load() {
+    fetch('lessons/lessons-data.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (list) {
+        (list || []).forEach(function (l) { if (l && l.slug) TITLES[l.slug] = l.title || ''; });
+        if (DATA) renderList();
+      })
+      .catch(function () {});
     return fetch('questions-data.json', { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (d) { DATA = d; renderList(); })
@@ -30,16 +39,20 @@
       $('pickInfo').textContent = 'لسه مفيش أسئلة للنوع ده. أول ما تتضاف في بنك الأسئلة هتظهر هنا.';
       return;
     }
-    $('pickInfo').textContent = 'اختار الاختبار اللي تحبه: ' + list.length + ' اختبار متاح.';
+    var total = list.reduce(function (n, s) { return n + s.questions.length; }, 0);
+    $('pickInfo').textContent = list.length + ' اختبار متاح، إجمالي ' + total + ' سؤال. اختار واحد وابدأ.';
     list.forEach(function (set) {
       var a = document.createElement('button');
       a.type = 'button';
       a.className = 'card nav-tile';
       a.style.textAlign = 'start';
-      var t = set.title || set.lessonSlug || 'اختبار';
+      a.style.alignItems = 'stretch';
+      a.style.minHeight = '132px';
+      var t = set.title || TITLES[set.lessonSlug] || set.lessonSlug || 'اختبار';
       var meta = [set.subject, set.grade, set.unit].filter(Boolean).join(' · ');
-      a.innerHTML = '<h3>' + esc(t) + '</h3><p>' + esc(meta) + '</p>' +
-        '<span class="more">' + set.questions.length + ' سؤال</span>';
+      a.innerHTML = '<h3>' + esc(t) + '</h3>' +
+        (meta ? '<p>' + esc(meta) + '</p>' : '') +
+        '<span class="more">' + set.questions.length + ' أسئلة</span>';
       a.addEventListener('click', function () { start(set); });
       box.appendChild(a);
     });
