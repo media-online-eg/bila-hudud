@@ -436,7 +436,9 @@
       if (!set) return;
       var box = document.createElement('div');
       box.className = 'panel soft';
-      box.style.margin = '26px 0';
+      box.style.margin = '26px auto';
+      box.style.maxWidth = '520px';
+      box.style.padding = '18px 20px';
       box.style.textAlign = 'center';
       box.innerHTML = '<p class="cap" style="margin:0 0 12px">جرّب نفسك في الدرس ده.</p>';
       var a = document.createElement('a');
