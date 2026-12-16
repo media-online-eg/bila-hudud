@@ -314,6 +314,12 @@ body.calm .card:hover,body.calm .btn:hover{transform:none;box-shadow:var(--shado
 figure{margin:0}
 figure svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:10px}
 figcaption{font-size:.9rem;color:var(--muted);margin-top:10px;font-weight:600}
+/* cartoon figures: bigger, easier caption on mobile */
+.fig-cartoon figcaption{font-size:1.16rem;line-height:1.8;font-weight:700;margin-top:12px}
+@media (max-width:720px){
+  .fig-cartoon figcaption{font-size:1.18rem;line-height:1.85}
+}
+
 .lesson-nav{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;margin-top:8px}
 details{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px 18px;margin-bottom:12px}
 details summary{cursor:pointer;font-weight:800;min-height:32px}
