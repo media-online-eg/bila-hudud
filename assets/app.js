@@ -21,6 +21,11 @@
     prefs.hc = true;
   }
 
+  /* مسار ضعاف السمع: نص أكبر افتراضيًا، من غير تباين عالي ومن غير ما يتحفظ على باقي الموقع */
+  if (!savedRaw && document.body && document.body.classList.contains('track-hearing')) {
+    prefs.fs = 3;
+  }
+
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {}
   }
