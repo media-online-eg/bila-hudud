@@ -1,7 +1,7 @@
 /* منصة تعليمية بلا حدود — service worker
    بيدّي الموقع إنه يفتح من غير نت: الصفحات الأساسية محفوظة، والدروس اللي اتفتحت
    قبل كده محفوظة كمان. أي تعديل جديد بيوصل أول ما يكون فيه نت. */
-var VERSION = 'bh-v1';
+var VERSION = 'bh-v2';
 var CORE = [
   '/',
   '/index.html',
@@ -27,7 +27,7 @@ var CORE = [
 ];
 
 /* LESSONS:START */
-var LESSONS = ["/lessons/division-area-model.html", "/lessons/chemical-changes.html", "/lessons/khamaseen-winds.html", "/lessons/poem-vocabulary.html", "/lessons/ai-basics.html", "/lessons/ai-study.html", "/lessons/digital-safety.html", "/lessons/digital-skills-teacher.html", "/lessons/arabic-word-types.html", "/lessons/english-five-senses.html", "/lessons/ict-computer-parts.html", "/lessons/math-g1-numbers-to-10.html", "/lessons/math-place-value.html", "/lessons/science-living-things.html", "/lessons/social-directions.html", "/lessons/tokkatsu-class-discussion.html"];
+var LESSONS = ["/lessons/division-area-model.html", "/lessons/chemical-changes.html", "/lessons/khamaseen-winds.html", "/lessons/poem-vocabulary.html", "/lessons/ai-basics.html", "/lessons/ai-study.html", "/lessons/digital-safety.html", "/lessons/digital-skills-teacher.html", "/lessons/arabic-word-types.html", "/lessons/english-five-senses.html", "/lessons/ict-computer-parts.html", "/lessons/math-g1-numbers-to-10.html", "/lessons/math-place-value.html", "/lessons/science-living-things.html", "/lessons/social-directions.html", "/lessons/tokkatsu-class-discussion.html", "/lessons/science-insect-growth.html", "/lessons/science-plant-growth.html", "/lessons/science-light.html", "/lessons/science-sound.html", "/lessons/science-wind.html", "/lessons/science-rubber-force.html", "/lessons/science-soil-water-egypt.html", "/lessons/arabic-dream-listening.html", "/lessons/arabic-dream-box.html", "/lessons/arabic-who-am-i.html", "/lessons/arabic-eslami-ya-misr.html", "/lessons/arabic-kindness-force.html", "/lessons/arabic-precious-free.html", "/lessons/arabic-think-win.html", "/lessons/arabic-happiness-road.html", "/lessons/arabic-nature-letter.html", "/lessons/arabic-old-tree-letter.html", "/lessons/arabic-small-actions.html", "/lessons/arabic-in-the-garden.html", "/lessons/social-map-life.html", "/lessons/social-map-evolution.html", "/lessons/social-info-sources.html", "/lessons/social-our-city.html", "/lessons/social-city-evolution.html", "/lessons/social-city-services.html", "/lessons/social-city-future.html", "/lessons/social-my-governorate.html", "/lessons/social-egypt-flag.html", "/lessons/social-egypt-world-map.html", "/lessons/social-egypt-landforms.html", "/lessons/social-egypt-resources.html", "/lessons/social-egypt-landmarks.html", "/lessons/ict-scientific-tools.html", "/lessons/ict-operating-systems.html", "/lessons/ict-assistive-tech.html", "/lessons/ict-common-problems.html", "/lessons/ict-data-sources.html", "/lessons/ict-internet-risks.html", "/lessons/ict-ethical-use.html", "/lessons/ict-search-skills.html", "/lessons/ict-reporting-channels.html", "/lessons/ict-digital-safety-p4.html", "/lessons/ict-final-project.html", "/lessons/english-helping-animals.html", "/lessons/english-jobs.html", "/lessons/math-renaming-place-values.html", "/lessons/math-number-forms.html", "/lessons/math-compose-decompose.html", "/lessons/math-compare-whole-numbers.html", "/lessons/math-order-round.html"];
 /* LESSONS:END */
 
 var CACHE = VERSION + '-core';
