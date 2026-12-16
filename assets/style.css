@@ -367,3 +367,9 @@ body.hc .install-card h2,body.hc .install-card p,body.hc .install-card li{color:
   .install-btn .lbl{display:none}
   .install-btn{padding:10px 12px}
 }
+
+/* مسار ضعاف السمع: إشارات بصرية أوضح، ومفيش اعتماد على الصوت */
+body.track-hearing .lesson-card,body.track-hearing .card{border-width:2px}
+body.track-hearing .site-nav a,body.track-hearing .chip,body.track-hearing .more{font-weight:700}
+body.track-hearing a{text-decoration:underline;text-underline-offset:3px}
+body.track-hearing :focus-visible{outline:3px solid #0b3d91;outline-offset:3px}

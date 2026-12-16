@@ -71,6 +71,21 @@ TRACKS = {
         'empty': 'لسه مفيش دروس في مسار المكفوفين وضعاف البصر. أول ما تتضاف دروس المسار في ملف بيانات الدروس، هتظهر هنا مرتبة بالصفوف.',
         'body_class': 'track-blind',
     },
+    'hearing': {
+        'file': 'hearing.html',
+        'title': 'ضعاف السمع',
+        'kicker': 'مسار ضعاف السمع',
+        'lead': 'دروس بنص كبير وواضح، وإشارات بصرية لكل خطوة. مفيش خطوة معتمدة على الصوت لوحدها: كل حاجة مكتوبة على الصفحة، والقراءة الصوتية اختيار مش شرط.',
+        'desc': 'دروس لضعاف السمع من الصف الأول للسادس الابتدائي: نص كبير واضح، وإشارات بصرية، ونشاط واختبار مع كل درس، من غير أي خطوة تعتمد على الصوت لوحدها.',
+        'empty': 'لسه مفيش دروس في مسار ضعاف السمع. أول ما تتضاف دروس المسار في ملف بيانات الدروس، هتظهر هنا مرتبة بالصفوف.',
+        'body_class': 'track-hearing',
+        'panel': [
+            'كل تعليمات الصفحة مكتوبة على الشاشة؛ مفيش تعليمات صوتية بس.',
+            'شرائح الصفوف أزرار حقيقية، والضغط عليها بيفلتر الدروس ويعلن النتيجة نصيًا.',
+            'النص بيفتح أكبر من باقي الموقع، وتقدر تكبّره أكتر من لوحة «الوصول الشامل».',
+            'القراءة الصوتية موجودة كاختيار في لوحة الوصول الشامل، ومش شرط لاستخدام الصفحة.',
+        ],
+    },
 }
 
 
@@ -202,19 +217,55 @@ def ensure_blind_scope():
         f.write_text(t, encoding='utf-8')
 
 
+def ensure_hearing_scope():
+    """مسار ضعاف السمع: نص أكبر افتراضيًا، وإشارات بصرية واضحة، من غير أي اعتماد على الصوت."""
+    p = ROOT / 'assets' / 'app.js'
+    s = p.read_text(encoding='utf-8')
+    if 'track-hearing' not in s:
+        anchor = """  if (!savedRaw && document.body && document.body.classList.contains('track-blind')) {
+    prefs.fs = 3;
+    prefs.hc = true;
+  }"""
+        inject = anchor + """
+
+  /* مسار ضعاف السمع: نص أكبر افتراضيًا، من غير تباين عالي ومن غير ما يتحفظ على باقي الموقع */
+  if (!savedRaw && document.body && document.body.classList.contains('track-hearing')) {
+    prefs.fs = 3;
+  }"""
+        assert anchor in s
+        s = s.replace(anchor, inject, 1)
+        p.write_text(s, encoding='utf-8')
+    c = ROOT / 'assets' / 'style.css'
+    css = c.read_text(encoding='utf-8')
+    rule = ('\n/* مسار ضعاف السمع: إشارات بصرية أوضح، ومفيش اعتماد على الصوت */\n'
+            'body.track-hearing .lesson-card,body.track-hearing .card{border-width:2px}\n'
+            'body.track-hearing .site-nav a,body.track-hearing .chip,body.track-hearing .more{font-weight:700}\n'
+            'body.track-hearing a{text-decoration:underline;text-underline-offset:3px}\n'
+            'body.track-hearing :focus-visible{outline:3px solid #0b3d91;outline-offset:3px}\n')
+    if 'body.track-hearing' not in css:
+        css = css.rstrip('\n') + '\n' + rule
+        c.write_text(css, encoding='utf-8')
+
+
 def ensure_sw_core():
     """بيضيف صفحات القسم لقائمة الـCORE في sw.js (ومش بيلمس قائمة الدروس) ويحدّث رقم النسخة."""
     p = ROOT / 'sw.js'
     s = p.read_text(encoding='utf-8')
-    if "'/special'" not in s.split('/* LESSONS:START */')[0]:
-        entries = ("  '/special',\n  '/special/index.html',\n  '/special/disabilities',\n"
-                   "  '/special/disabilities.html',\n  '/special/blind',\n  '/special/blind.html',\n")
-        s = s.replace("  '/feedback.html',\n", "  '/feedback.html',\n" + entries, 1)
-        m = re.search(r"var VERSION = 'bh-v(\d+)';", s)
-        if m:
-            nxt = int(m.group(1)) + 1
-            s = s.replace(m.group(0), f"var VERSION = 'bh-v{nxt}';", 1)
-        p.write_text(s, encoding='utf-8')
+    core, sep, rest = s.partition('/* LESSONS:START */')
+    wanted = ["'/special'", "'/special/index.html'", "'/special/disabilities'",
+              "'/special/disabilities.html'", "'/special/blind'", "'/special/blind.html'",
+              "'/special/hearing'", "'/special/hearing.html'"]
+    missing = [w for w in wanted if w not in core]
+    if not missing:
+        return
+    anchor = "  '/feedback.html',\n"
+    add = ''.join(f'  {w},\n' for w in missing)
+    core = core.replace(anchor, anchor + add, 1)
+    m = re.search(r"var VERSION = 'bh-v(\d+)';", core)
+    if m:
+        core = core.replace(m.group(0), f"var VERSION = 'bh-v{int(m.group(1)) + 1}';", 1)
+    p.write_text(core + sep + rest, encoding='utf-8')
+    print('sw: اتضاف', len(missing), 'مسار')
 
 
 def ensure_css():
@@ -306,6 +357,13 @@ def track_body(key, items):
         else '      <div class="grid cols-3" id="trackList"></div>'
     )
     initial_count = f'عدد الدروس المعروضة: {len(ordered)}' if ordered else 'مفيش دروس في المسار ده لسه.'
+    notes = t.get('panel') or []
+    panel_block = ''
+    if notes:
+        lis = ''.join(f'          <li>{html.escape(n)}</li>\n' for n in notes)
+        panel_block = ('  <section>\n    <div class="wrap">\n      <div class="panel soft">\n'
+                       '        <h2>إزاي الصفحة دي متظبطة</h2>\n        <ul class="ticks">\n'
+                       + lis + '        </ul>\n      </div>\n    </div>\n  </section>\n')
     return f'''<main id="main">
 
   <section class="hero">
@@ -317,6 +375,7 @@ def track_body(key, items):
     </div>
   </section>
 
+{panel_block}
   <section id="lessons">
     <div class="wrap">
       <div class="section-head">
@@ -344,10 +403,11 @@ SECTION_BODY = '''<main id="main">
     <div class="wrap">
       <span class="kicker">قسم مستقل</span>
       <h1>قدرات خاصة</h1>
-      <p class="lead">مسارين منفصلين: واحد لذوي الهمم، وواحد للمكفوفين وضعاف البصر. الدروس بلغة مبسّطة، ومع كل درس نشاط واختبار، وأدوات الوصول الشامل شغالة في القسم كله.</p>
+      <p class="lead">تلات مسارات منفصلة: واحد لذوي الهمم، وواحد للمكفوفين وضعاف البصر، وواحد لضعاف السمع. الدروس بلغة مبسّطة، ومع كل درس نشاط واختبار، وأدوات الوصول الشامل شغالة في القسم كله.</p>
       <div class="hero-actions">
         <a class="btn" href="disabilities.html">ذوي الهمم</a>
         <a class="btn ghost" href="blind.html">المكفوفين وضعاف البصر</a>
+        <a class="btn ghost" href="hearing.html">ضعاف السمع</a>
       </div>
     </div>
   </section>
@@ -355,11 +415,11 @@ SECTION_BODY = '''<main id="main">
   <section>
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">المسارين</span>
+        <span class="kicker">المسارات</span>
         <h2>اختار المسار اللي يناسبك</h2>
-        <p class="lead">الدروس في المسارين للصفوف من الأول للسادس الابتدائي، وفي كل صفحة شرائح صفوف بتفلتر الدروس على طول.</p>
+        <p class="lead">الدروس في المسارات التلاتة للصفوف من الأول للسادس الابتدائي، وفي كل صفحة شرائح صفوف بتفلتر الدروس على طول.</p>
       </div>
-      <div class="grid cols-2">
+      <div class="grid cols-3">
         <a class="card nav-tile" href="disabilities.html">
           <h3>ذوي الهمم</h3>
           <p>شرح مبسّط وخطوات قصيرة، ونشاط واختبار مع كل درس، وأدوات الوصول الشامل فوق في كل صفحة.</p>
@@ -370,7 +430,22 @@ SECTION_BODY = '''<main id="main">
           <p>ترتيب يخدم قارئ الشاشة، وخط كبير وتباين عالي بيفتحوا مع الصفحة، وقراءة صوتية للمحتوى.</p>
           <span class="more">افتح المسار</span>
         </a>
+        <a class="card nav-tile accent-gold" href="hearing.html">
+          <h3>ضعاف السمع</h3>
+          <p>نص كبير وواضح، وإشارات بصرية لكل خطوة، ومفيش خطوة معتمدة على الصوت لوحدها.</p>
+          <span class="more">افتح المسار</span>
+        </a>
       </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <a class="card nav-tile accent-gold" href="../inclusion.html">
+        <h3>الوصول الشامل: كل حاجة واضحة من أول شاشة</h3>
+        <p>الصفحة دي مكتوبة بشرح مبسّط، وفيها أدوات بتغيّر شكل الموقع نفسه عشان يناسب نظرك وسمعك وحركتك. مفيش حاجة مخبّية في قايمة صغيرة.</p>
+        <span class="more">افتح صفحة الوصول الشامل</span>
+      </a>
     </div>
   </section>
 
@@ -439,6 +514,7 @@ def main():
     ensure_home_tile()
     ensure_brand_line()
     ensure_blind_scope()
+    ensure_hearing_scope()
     ensure_sw_core()
     ensure_css()
 
@@ -481,7 +557,7 @@ def main():
 def write_sitemap(data):
     pages = ['/', '/lessons', '/ai', '/students', '/parents', '/teachers',
              '/inclusion', '/resources', '/feedback', '/app/',
-             '/special', '/special/disabilities', '/special/blind']
+             '/special', '/special/disabilities', '/special/blind', '/special/hearing']
     urls = [f'  <url><loc>{SITE}{p}</loc><changefreq>weekly</changefreq></url>' for p in pages]
     for d in data:
         urls.append(f'  <url><loc>{SITE}/lessons/{d["slug"]}</loc><changefreq>monthly</changefreq></url>')

@@ -13,6 +13,7 @@
   <url><loc>https://bila-hudud.vercel.app/special</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://bila-hudud.vercel.app/special/disabilities</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://bila-hudud.vercel.app/special/blind</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/special/hearing</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://bila-hudud.vercel.app/lessons/division-area-model</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://bila-hudud.vercel.app/lessons/chemical-changes</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://bila-hudud.vercel.app/lessons/khamaseen-winds</loc><changefreq>monthly</changefreq></url>
@@ -406,4 +407,14 @@
   <url><loc>https://bila-hudud.vercel.app/lessons/arabic1-letter-dal</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://bila-hudud.vercel.app/lessons/arabic1-letter-khaa</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://bila-hudud.vercel.app/lessons/arabic1-letter-taa</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/lessons/hearing-similar-sounds</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/lessons/hearing-lip-reading-basics</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/lessons/hearing-classroom-talk</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/lessons/hearing-asking-help</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/lessons/hearing-visual-signals</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/lessons/hearing-sign-language-intro</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/lessons/hearing-written-instructions</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/lessons/hearing-safety-alerts</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/lessons/hearing-live-captions</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://bila-hudud.vercel.app/lessons/hearing-lip-reading-practice</loc><changefreq>monthly</changefreq></url>
 </urlset>

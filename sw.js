@@ -1,7 +1,7 @@
 /* منصة تعليمية بلا حدود — service worker
    بيدّي الموقع إنه يفتح من غير نت: الصفحات الأساسية محفوظة، والدروس اللي اتفتحت
    قبل كده محفوظة كمان. أي تعديل جديد بيوصل أول ما يكون فيه نت. */
-var VERSION = 'bh-v34';
+var VERSION = 'bh-v35';
 var CORE = [
   '/',
   '/index.html',
@@ -13,6 +13,14 @@ var CORE = [
   '/inclusion.html',
   '/resources.html',
   '/feedback.html',
+  '/special',
+  '/special/index.html',
+  '/special/disabilities',
+  '/special/disabilities.html',
+  '/special/blind',
+  '/special/blind.html',
+  '/special/hearing',
+  '/special/hearing.html',
   '/404.html',
   '/assets/style.css',
   '/assets/app.js',
