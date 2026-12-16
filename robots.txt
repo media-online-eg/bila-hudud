@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bila-hudud.vercel.app/sitemap.xml

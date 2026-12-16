@@ -4,14 +4,22 @@
 
   var KEY = 'bh-prefs-v1';
   var prefs = { fs: 1, hc: false, calm: false };
+  var savedRaw = null;
   try {
-    var saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+    savedRaw = localStorage.getItem(KEY);
+    var saved = JSON.parse(savedRaw || '{}');
     if (saved && typeof saved === 'object') {
       prefs.fs = saved.fs || 1;
       prefs.hc = !!saved.hc;
       prefs.calm = !!saved.calm;
     }
   } catch (e) {}
+
+  /* مسار المكفوفين: خط كبير وتباين عالي افتراضيًا، من غير ما يتحفظ على باقي الموقع */
+  if (!savedRaw && document.body && document.body.classList.contains('track-blind')) {
+    prefs.fs = 3;
+    prefs.hc = true;
+  }
 
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {}
