@@ -418,3 +418,33 @@
   applyPrefs();
   window.addEventListener('beforeunload', stopReading);
 })();
+
+/* زرار «اختبر نفسك» جوه كل صفحة درس: بيدوّر على مجموعة أسئلة الدرس دي في بنك الأسئلة */
+(function () {
+  var m = location.pathname.match(/\/lessons\/([a-z0-9-]+)\.html$/i);
+  if (!m) return;
+  var slug = m[1].toLowerCase();
+  if (slug === 'index' || slug === 'lessons-data') return;
+  var nav = document.querySelector('.lesson-nav');
+  if (!nav) return;
+  fetch('../questions-data.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : []; })
+    .then(function (list) {
+      var set = (list || []).filter(function (s) {
+        return s.lessonSlug === slug && s.questions && s.questions.length;
+      })[0];
+      if (!set) return;
+      var box = document.createElement('div');
+      box.className = 'panel soft';
+      box.style.margin = '26px 0';
+      box.style.textAlign = 'center';
+      box.innerHTML = '<p class="cap" style="margin:0 0 12px">جرّب نفسك في الدرس ده.</p>';
+      var a = document.createElement('a');
+      a.className = 'btn';
+      a.href = '../test.html?set=' + encodeURIComponent(slug);
+      a.textContent = 'اختبر نفسك: ' + set.questions.length + ' أسئلة';
+      box.appendChild(a);
+      nav.parentNode.insertBefore(box, nav);
+    })
+    .catch(function () {});
+})();

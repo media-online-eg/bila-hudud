@@ -16,7 +16,7 @@
       .catch(function () {});
     return fetch('questions-data.json', { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (d) { DATA = d; renderList(); })
+      .then(function (d) { DATA = d; renderList(); openFromUrl(); })
       .catch(function () { $('pickInfo').textContent = 'مش قادرين نحمّل بنك الأسئلة دلوقتي. جرّب تحدّث الصفحة.'; });
   }
 
@@ -56,6 +56,19 @@
       a.addEventListener('click', function () { start(set); });
       box.appendChild(a);
     });
+  }
+
+  function openFromUrl() {
+    var slug = (location.search.match(/[?&]set=([^&]+)/) || [])[1];
+    if (!slug) return;
+    slug = decodeURIComponent(slug);
+    var set = (DATA || []).filter(function (s) { return s.lessonSlug === slug && s.questions && s.questions.length; })[0];
+    if (!set) return;
+    Array.prototype.forEach.call($('modes').children, function (c) {
+      var on = c.getAttribute('data-mode') === cadenceOf(set);
+      c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', String(on));
+    });
+    start(set);
   }
 
   function esc(s) {
@@ -134,6 +147,19 @@
     showQuestion();
   }
 
+  function nextStepFor(set) {
+    var D = DATA || [];
+    if (!set) return null;
+    var want = set.level === 'lesson' ? 'unit' : (set.level === 'unit' ? 'term' : '');
+    if (!want) return null;
+    var c = D.filter(function (s) {
+      return s.level === want && s.questions && s.questions.length &&
+        s.subject === set.subject && s.grade === set.grade;
+    });
+    if (!c.length) return null;
+    return { label: want === 'unit' ? 'اختبار الوحدة' : 'اختبار الترم', set: c[0] };
+  }
+
   function finish() {
     var n = state.set.questions.length;
     var pct = Math.round((state.right / n) * 100);
@@ -142,6 +168,20 @@
     $('resTitle').textContent = 'نتيجتك: ' + state.right + ' من ' + n + ' (' + pct + '%)';
     $('resDetail').textContent = pct >= 80 ? 'ممتاز، خلصت الاختبار بنتيجة عالية.' :
       pct >= 50 ? 'كويس، وتقدر تعيده وتجيب أعلى.' : 'محاولة أولى، اقرا الشرح تاني وجرّب من جديد.';
+    var nx = nextStepFor(state.set);
+    var box = $('resNext');
+    if (nx) {
+      box.hidden = false;
+      var meta = [nx.set.subject, nx.set.grade].filter(Boolean).join(' · ');
+      box.innerHTML = '<p class="cap" style="margin:0 0 10px">اللي بعده في المسار: ' + esc(nx.label) +
+        (nx.set.title ? ' — ' + esc(nx.set.title) : (meta ? ' (' + esc(meta) + ')' : '')) + '</p>';
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'btn';
+      b.textContent = 'ابدأ ' + nx.label;
+      b.addEventListener('click', function () { start(nx.set); });
+      box.appendChild(b);
+    } else { box.hidden = true; box.innerHTML = ''; }
     $('resultWrap').scrollIntoView({ block: 'start' });
     $('resTitle').focus();
     $('live').textContent = 'النتيجة: ' + state.right + ' من ' + n + '، النسبة ' + pct + '%.';
