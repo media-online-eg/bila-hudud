@@ -2,6 +2,36 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/hearing",
+      "destination": "/special/hearing",
+      "permanent": false
+    },
+    {
+      "source": "/hearing.html",
+      "destination": "/special/hearing",
+      "permanent": false
+    },
+    {
+      "source": "/blind",
+      "destination": "/special/blind",
+      "permanent": false
+    },
+    {
+      "source": "/blind.html",
+      "destination": "/special/blind",
+      "permanent": false
+    },
+    {
+      "source": "/disabilities",
+      "destination": "/special/disabilities",
+      "permanent": false
+    },
+    {
+      "source": "/disabilities.html",
+      "destination": "/special/disabilities",
+      "permanent": false
+    },
+    {
       "source": "/ai-basics",
       "destination": "/lessons/ai-basics",
       "permanent": true
