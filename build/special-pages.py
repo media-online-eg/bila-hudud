@@ -368,7 +368,7 @@ def track_body(key, items):
 
   <section class="hero">
     <div class="wrap">
-      <p class="muted" style="margin:0 0 10px"><a href="../index.html">الرئيسية</a> ← <a href="index.html">قدرات خاصة</a> ← {html.escape(t['title'])}</p>
+      <p class="muted" style="margin:0 0 10px"><a href="../index.html">الرئيسية</a> ← <a href="/special/index.html">قدرات خاصة</a> ← {html.escape(t['title'])}</p>
       <span class="kicker">{html.escape(t['kicker'])}</span>
       <h1>{html.escape(t['title'])}</h1>
       <p class="lead">{html.escape(t['lead'])}</p>
@@ -405,9 +405,9 @@ SECTION_BODY = '''<main id="main">
       <h1>قدرات خاصة</h1>
       <p class="lead">تلات مسارات منفصلة: واحد لذوي الهمم، وواحد للمكفوفين وضعاف البصر، وواحد لضعاف السمع. الدروس بلغة مبسّطة، ومع كل درس نشاط واختبار، وأدوات الوصول الشامل شغالة في القسم كله.</p>
       <div class="hero-actions">
-        <a class="btn" href="disabilities.html">ذوي الهمم</a>
-        <a class="btn ghost" href="blind.html">المكفوفين وضعاف البصر</a>
-        <a class="btn ghost" href="hearing.html">ضعاف السمع</a>
+        <a class="btn" href="/special/disabilities.html">ذوي الهمم</a>
+        <a class="btn ghost" href="/special/blind.html">المكفوفين وضعاف البصر</a>
+        <a class="btn ghost" href="/special/hearing.html">ضعاف السمع</a>
       </div>
     </div>
   </section>
@@ -420,17 +420,17 @@ SECTION_BODY = '''<main id="main">
         <p class="lead">الدروس في المسارات التلاتة للصفوف من الأول للسادس الابتدائي، وفي كل صفحة شرائح صفوف بتفلتر الدروس على طول.</p>
       </div>
       <div class="grid cols-3">
-        <a class="card nav-tile" href="disabilities.html">
+        <a class="card nav-tile" href="/special/disabilities.html">
           <h3>ذوي الهمم</h3>
           <p>شرح مبسّط وخطوات قصيرة، ونشاط واختبار مع كل درس، وأدوات الوصول الشامل فوق في كل صفحة.</p>
           <span class="more">افتح المسار</span>
         </a>
-        <a class="card nav-tile accent-sky" href="blind.html">
+        <a class="card nav-tile accent-sky" href="/special/blind.html">
           <h3>المكفوفين وضعاف البصر</h3>
           <p>ترتيب يخدم قارئ الشاشة، وخط كبير وتباين عالي بيفتحوا مع الصفحة، وقراءة صوتية للمحتوى.</p>
           <span class="more">افتح المسار</span>
         </a>
-        <a class="card nav-tile accent-gold" href="hearing.html">
+        <a class="card nav-tile accent-gold" href="/special/hearing.html">
           <h3>ضعاف السمع</h3>
           <p>نص كبير وواضح، وإشارات بصرية لكل خطوة، ومفيش خطوة معتمدة على الصوت لوحدها.</p>
           <span class="more">افتح المسار</span>
