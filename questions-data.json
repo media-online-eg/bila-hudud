@@ -21736,5 +21736,654 @@
     "explain": "الثبات في الزمن."
    }
   ]
+ },
+ {
+  "lessonSlug": "english6-amazing-places-egypt",
+  "title": "Unit 1: Amazing Places in Egypt — أماكن مذهلة في مصر",
+  "level": "lesson",
+  "subject": "إنجليزي",
+  "grade": "الصف السادس الابتدائي",
+  "questions": [
+   {
+    "q": "كلمة souvenirs معناها إيه؟",
+    "choices": [
+     "تذكارات",
+     "شعاب مرجانية",
+     "منظر طبيعي"
+    ],
+    "answer": 0,
+    "explain": "souvenirs = تذكارات."
+   },
+   {
+    "q": "الفاعل المفرد الغائب في المضارع البسيط بياخد إيه؟",
+    "choices": [
+     "ed",
+     "s للفعل",
+     "ing"
+    ],
+    "answer": 1,
+    "explain": "She visits Aswan every year."
+   },
+   {
+    "q": "نفي المضارع البسيط مع he إيه؟",
+    "choices": [
+     "don't + المصدر",
+     "not + ing",
+     "doesn't + المصدر"
+    ],
+    "answer": 2,
+    "explain": "doesn't مع المفرد الغائب."
+   },
+   {
+    "q": "كلمة coral reefs معناها إيه؟",
+    "choices": [
+     "شعاب مرجانية",
+     "كائنات بحرية",
+     "أماكن أثرية"
+    ],
+    "answer": 0,
+    "explain": "coral reefs = شعاب مرجانية."
+   },
+   {
+    "q": "«The museum opens at nine» بتعبّر عن إيه؟",
+    "choices": [
+     "حدث في الماضي",
+     "حقيقة ثابتة",
+     "حدث بيحصل الآن"
+    ],
+    "answer": 1,
+    "explain": "المضارع البسيط للحقائق."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english6-our-nature",
+  "title": "Unit 2: Our Nature — طبيعتنا",
+  "level": "lesson",
+  "subject": "إنجليزي",
+  "grade": "الصف السادس الابتدائي",
+  "questions": [
+   {
+    "q": "المضارع المستمر بيتكوّن إزاي؟",
+    "choices": [
+     "am/is/are + فعل + ing",
+     "فعل + ed",
+     "فعل + s"
+    ],
+    "answer": 0,
+    "explain": "مثل She is watering the plants now."
+   },
+   {
+    "q": "كلمة rare معناها إيه؟",
+    "choices": [
+     "سريع",
+     "نادر",
+     "شائع"
+    ],
+    "answer": 1,
+    "explain": "rare = نادر."
+   },
+   {
+    "q": "«He waters the plants every day» بيعبّر عن إيه؟",
+    "choices": [
+     "حدث الآن",
+     "حدث في الماضي",
+     "عادة"
+    ],
+    "answer": 2,
+    "explain": "every day = عادة، مضارع بسيط."
+   },
+   {
+    "q": "«Look! The children … basil» تكمل إزاي؟",
+    "choices": [
+     "are planting",
+     "plant",
+     "planted"
+    ],
+    "answer": 0,
+    "explain": "Look! دليل على المضارع المستمر."
+   },
+   {
+    "q": "كلمة habitat معناها إيه؟",
+    "choices": [
+     "نكهة",
+     "موطن",
+     "سماد"
+    ],
+    "answer": 1,
+    "explain": "habitat = موطن."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english6-community-builders",
+  "title": "Unit 3: Community Builders — بنّاؤو المجتمع",
+  "level": "lesson",
+  "subject": "إنجليزي",
+  "grade": "الصف السادس الابتدائي",
+  "questions": [
+   {
+    "q": "كلمة paramedic معناها إيه؟",
+    "choices": [
+     "مسعف",
+     "مهندس معماري",
+     "خياط"
+    ],
+    "answer": 0,
+    "explain": "paramedic = مسعف."
+   },
+   {
+    "q": "can بيتبعها الفعل إزاي؟",
+    "choices": [
+     "بإضافة ed",
+     "في المصدر",
+     "بإضافة ing"
+    ],
+    "answer": 1,
+    "explain": "can + مصدر."
+   },
+   {
+    "q": "نفي can إيه؟",
+    "choices": [
+     "doesn't can",
+     "not can",
+     "can't + مصدر"
+    ],
+    "answer": 2,
+    "explain": "A mechanic can't fix a broken pipe."
+   },
+   {
+    "q": "be able to بتستخدم إمتى؟",
+    "choices": [
+     "في الأزمنة التانية",
+     "في المضارع بس",
+     "مش بتستخدم"
+    ],
+    "answer": 0,
+    "explain": "She was able to repair the vehicle."
+   },
+   {
+    "q": "المهندس المعماري بيعمل إيه؟",
+    "choices": [
+     "بيصلح أنابيب",
+     "بيصمم مباني",
+     "بيخيط هدوم"
+    ],
+    "answer": 1,
+    "explain": "An architect designs buildings."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english6-resources-around-us",
+  "title": "Unit 4: Resources Around Us — موارد حوالينا",
+  "level": "lesson",
+  "subject": "إنجليزي",
+  "grade": "الصف السادس الابتدائي",
+  "questions": [
+   {
+    "q": "should بتستخدم لإيه؟",
+    "choices": [
+     "النصح",
+     "الإلزام القانوني",
+     "المنع"
+    ],
+    "answer": 0,
+    "explain": "should للنصيحة."
+   },
+   {
+    "q": "mustn't معناها إيه؟",
+    "choices": [
+     "مسموح",
+     "ممنوع",
+     "نصيحة"
+    ],
+    "answer": 1,
+    "explain": "mustn't للممنوع."
+   },
+   {
+    "q": "كلمة pollute معناها إيه؟",
+    "choices": [
+     "يزيّن",
+     "يحمي",
+     "يلوّث"
+    ],
+    "answer": 2,
+    "explain": "pollute = يلوّث."
+   },
+   {
+    "q": "«We must keep the beach clean» دي نصيحة ولا إلزام؟",
+    "choices": [
+     "إلزام",
+     "نصيحة",
+     "سؤال"
+    ],
+    "answer": 0,
+    "explain": "must للإلزام."
+   },
+   {
+    "q": "«He should protects the trees» — الصح إيه؟",
+    "choices": [
+     "He shoulds protect the trees",
+     "He should protect the trees",
+     "He should protects the trees"
+    ],
+    "answer": 1,
+    "explain": "بعد should الفعل بدون s."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english6-made-in-egypt",
+  "title": "Unit 5: Made in Egypt — صناعة مصرية",
+  "level": "lesson",
+  "subject": "إنجليزي",
+  "grade": "الصف السادس الابتدائي",
+  "questions": [
+   {
+    "q": "ماضي make إيه؟",
+    "choices": [
+     "made",
+     "maked",
+     "maken"
+    ],
+    "answer": 0,
+    "explain": "make → made فعل شاذ."
+   },
+   {
+    "q": "ماضي visit إيه؟",
+    "choices": [
+     "visit",
+     "visited",
+     "visitted"
+    ],
+    "answer": 1,
+    "explain": "الفعل المنتظم بياخد ed."
+   },
+   {
+    "q": "نفي الماضي البسيط إزاي؟",
+    "choices": [
+     "don't + ed",
+     "not + ed",
+     "didn't + المصدر"
+    ],
+    "answer": 2,
+    "explain": "We didn't visit the museum."
+   },
+   {
+    "q": "كلمة mummy معناها إيه؟",
+    "choices": [
+     "مومياء",
+     "كتيّب",
+     "تلفريك"
+    ],
+    "answer": 0,
+    "explain": "mummy = مومياء."
+   },
+   {
+    "q": "من كلمات الدلالة على الماضي إيه؟",
+    "choices": [
+     "tomorrow",
+     "yesterday",
+     "now"
+    ],
+    "answer": 1,
+    "explain": "yesterday وlast week."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english6-water-savers",
+  "title": "Unit 6: Water Savers — موفّرو المياه",
+  "level": "lesson",
+  "subject": "إنجليزي",
+  "grade": "الصف السادس الابتدائي",
+  "questions": [
+   {
+    "q": "المشكلة في القصة إيه؟",
+    "choices": [
+     "تسريب في الأنبوب",
+     "نافورة كبيرة",
+     "مطر غزير"
+    ],
+    "answer": 0,
+    "explain": "a leaking pipe."
+   },
+   {
+    "q": "الأطفال عملوا إيه الأول؟",
+    "choices": [
+     "قفلوا المية عن الحيّ",
+     "بلّغوا شخص كبير",
+     "صلّحوا الأنبوب لوحدهم"
+    ],
+    "answer": 1,
+    "explain": "الأول إبلاغ شخص كبير."
+   },
+   {
+    "q": "كلمة leak معناها إيه؟",
+    "choices": [
+     "فيضان",
+     "خرطوم",
+     "تسريب"
+    ],
+    "answer": 2,
+    "explain": "leak = تسريب."
+   },
+   {
+    "q": "الدرس من القصة إيه؟",
+    "choices": [
+     "ترشيد المياه مسؤولية الجميع",
+     "المية مش مهمة",
+     "الأنابيب بتتصلح لوحدها"
+    ],
+    "answer": 0,
+    "explain": "save water and take care together."
+   },
+   {
+    "q": "«The tap was dripping all night» معناها إيه؟",
+    "choices": [
+     "الصنبور كان مكسور خالص",
+     "الصنبور كان بيقطّر طول الليل",
+     "الصنبور كان مقفول"
+    ],
+    "answer": 1,
+    "explain": "dripping = بيقطّر."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "special3-reading-signs",
+  "title": "أقرأ اللافتات والرموز",
+  "level": "lesson",
+  "subject": "قدرات خاصة",
+  "grade": "الصف الثالث الابتدائي",
+  "questions": [
+   {
+    "q": "لافتة «ممنوع الوقوف» معناها إيه؟",
+    "choices": [
+     "ممنوع أقف هنا",
+     "أقف هنا",
+     "خطر حريق"
+    ],
+    "answer": 0,
+    "explain": "لافتات المنع بتقول «ممنوع»."
+   },
+   {
+    "q": "رمز الكهربا معناه إيه؟",
+    "choices": [
+     "مخرج",
+     "خطر",
+     "حمام"
+    ],
+    "answer": 1,
+    "explain": "رمز الكهربا تحذير."
+   },
+   {
+    "q": "قبل الحركة نعمل إيه؟",
+    "choices": [
+     "نجري",
+     "نطنّش",
+     "نقرا اللافتة"
+    ],
+    "answer": 2,
+    "explain": "القراءة قبل التصرف."
+   },
+   {
+    "q": "لو اللافتة تالفة نعمل إيه؟",
+    "choices": [
+     "نقول لشخص كبير",
+     "نكمل عادي",
+     "نشيلها"
+    ],
+    "answer": 0,
+    "explain": "الإبلاغ عن اللافتة التالفة."
+   },
+   {
+    "q": "لو مش فاهمين اللافتة نعمل إيه؟",
+    "choices": [
+     "نقف مكاننا للأبد",
+     "نسأل",
+     "نخمّن"
+    ],
+    "answer": 1,
+    "explain": "السؤال مسموح."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "special3-money-skills",
+  "title": "الفلوس: أجمع وأشتري وأحسب الباقي",
+  "level": "lesson",
+  "subject": "قدرات خاصة",
+  "grade": "الصف الثالث الابتدائي",
+  "questions": [
+   {
+    "q": "الباقي بيتحسب إزاي؟",
+    "choices": [
+     "معانا − السعر",
+     "السعر − معانا",
+     "معانا + السعر"
+    ],
+    "answer": 0,
+    "explain": "الباقي = معانا ناقص السعر."
+   },
+   {
+    "q": "القائمة ١٥ + ٩ ومعانا ٣٠، الباقي كام؟",
+    "choices": [
+     "٩",
+     "٦",
+     "٤"
+    ],
+    "answer": 1,
+    "explain": "٢٤ − ٣٠ = ٦."
+   },
+   {
+    "q": "الأرخص دايمًا الأفضل؟",
+    "choices": [
+     "أيوه دايمًا",
+     "مش بنقارن",
+     "لأ، الجودة والكمية مهمين"
+    ],
+    "answer": 2,
+    "explain": "الأرخص مش دايمًا الأفضل."
+   },
+   {
+    "q": "الادخار بيساعد في إيه؟",
+    "choices": [
+     "حاجة أكبر بعدين",
+     "ضياع الفلوس",
+     "مفيش فايدة"
+    ],
+    "answer": 0,
+    "explain": "الادخار لحاجة أكبر."
+   },
+   {
+    "q": "قبل الشراء نعمل إيه؟",
+    "choices": [
+     "نستلف",
+     "نكتب اللي محتاجينه ونجمع الأسعار",
+     "نشتري على طول"
+    ],
+    "answer": 1,
+    "explain": "التخطيط قبل الشراء."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "special3-daily-plan",
+  "title": "أخطط يومي",
+  "level": "lesson",
+  "subject": "قدرات خاصة",
+  "grade": "الصف الثالث الابتدائي",
+  "questions": [
+   {
+    "q": "بنبدأ المهام بإيه؟",
+    "choices": [
+     "الأهم والأصعب",
+     "الأسهل",
+     "العشوائي"
+    ],
+    "answer": 0,
+    "explain": "الأهم والأصعب الأول."
+   },
+   {
+    "q": "كل سطر في الخطة فيه إيه؟",
+    "choices": [
+     "لا شيء",
+     "مهمة واحدة",
+     "خمس مهام"
+    ],
+    "answer": 1,
+    "explain": "مهمة واحدة في كل سطر."
+   },
+   {
+    "q": "بعد ما نخلص مهمة نعمل إيه؟",
+    "choices": [
+     "نمسحها",
+     "نكررها",
+     "نعلّم عليها"
+    ],
+    "answer": 2,
+    "explain": "تعليم المهام المخلّصة."
+   },
+   {
+    "q": "المرونة في الخطة مسموحة؟",
+    "choices": [
+     "أيوه لو الظروف اتغيرت",
+     "لأ خالص",
+     "بس لو الخطة فشلت"
+    ],
+    "answer": 0,
+    "explain": "المرونة مسموحة."
+   },
+   {
+    "q": "وقت الراحة بيتحط فين؟",
+    "choices": [
+     "آخر الأسبوع بس",
+     "جوه الخطة",
+     "مش بيتحط"
+    ],
+    "answer": 1,
+    "explain": "الراحة جزء من الخطة."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "special3-friendship",
+  "title": "أصاحب وأحترم",
+  "level": "lesson",
+  "subject": "قدرات خاصة",
+  "grade": "الصف الثالث الابتدائي",
+  "questions": [
+   {
+    "q": "إزاي أبدأ حديث مع زميل؟",
+    "choices": [
+     "«ممكن ألعب معاك؟»",
+     "أسكت",
+     "أخد اللعبة"
+    ],
+    "answer": 0,
+    "explain": "جمل صغيرة بلطف."
+   },
+   {
+    "q": "قبل ما أستلف حاجة أقول إيه؟",
+    "choices": [
+     "مش مهم",
+     "«ممكن أستلف القلم؟»",
+     "آخدها على طول"
+    ],
+    "answer": 1,
+    "explain": "الاستئذان قبل الأخذ."
+   },
+   {
+    "q": "حل الخلاف بيبدأ بإيه؟",
+    "choices": [
+     "نصرخ",
+     "نسيب بعض",
+     "نوقف ونهدأ"
+    ],
+    "answer": 2,
+    "explain": "الهدوء الأول."
+   },
+   {
+    "q": "لو الخلاف صعب نعمل إيه؟",
+    "choices": [
+     "نطلب مساعدة شخص كبير",
+     "نضرب",
+     "نسكت للأبد"
+    ],
+    "answer": 0,
+    "explain": "طلب المساعدة مسموح."
+   },
+   {
+    "q": "المشاركة بتكون إزاي؟",
+    "choices": [
+     "مفيش مشاركة",
+     "ناخد دور بعض",
+     "واحد ياخد كل حاجة"
+    ],
+    "answer": 1,
+    "explain": "الأدوار بالتساوي."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "special3-kitchen-safety",
+  "title": "المطبخ بأمان",
+  "level": "lesson",
+  "subject": "قدرات خاصة",
+  "grade": "الصف الثالث الابتدائي",
+  "questions": [
+   {
+    "q": "نلمس البوتاجاز لوحدنا؟",
+    "choices": [
+     "لأ",
+     "أيوه",
+     "لو مشتعل بس"
+    ],
+    "answer": 0,
+    "explain": "مش نلمس البوتاجاز لوحدنا."
+   },
+   {
+    "q": "إيدنا تكون إزاي قبل الكهربا؟",
+    "choices": [
+     "بالقفاز بس",
+     "ناشفة",
+     "مبلولة"
+    ],
+    "answer": 1,
+    "explain": "إيد ناشفة قبل الكهربا."
+   },
+   {
+    "q": "الأواني السخنة بنشيلها بإيه؟",
+    "choices": [
+     "إيد عريانة",
+     "ورقة",
+     "فوطة سميكة"
+    ],
+    "answer": 2,
+    "explain": "فوطة سميكة للأواني السخنة."
+   },
+   {
+    "q": "السكينة بنستخدمها إمتى؟",
+    "choices": [
+     "بإشراف شخص كبير",
+     "لوحدنا",
+     "في اللعب"
+    ],
+    "answer": 0,
+    "explain": "السكينة بإشراف."
+   },
+   {
+    "q": "لو حلة سخنة على البوتاجاز نعمل إيه؟",
+    "choices": [
+     "نطفّي النار بالمياه",
+     "نده على شخص كبير",
+     "نلمسها"
+    ],
+    "answer": 1,
+    "explain": "خطر حروق."
+   }
+  ]
  }
 ]
