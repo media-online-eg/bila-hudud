@@ -21382,5 +21382,359 @@
     "explain": "إعادة بهدوء للتحقق."
    }
   ]
+ },
+ {
+  "lessonSlug": "english5-food-nature-culture",
+  "title": "Food, Nature, and Culture — الأكل والطبيعة والثقافة",
+  "level": "lesson",
+  "subject": "English",
+  "grade": "الصف الخامس الابتدائي",
+  "questions": [
+   {
+    "q": "كلمة crocodile معناها إيه؟",
+    "choices": [
+     "تمساح",
+     "خرطوم",
+     "ظل"
+    ],
+    "answer": 0,
+    "explain": "crocodile = تمساح."
+   },
+   {
+    "q": "always معناها إيه؟",
+    "choices": [
+     "أحيانًا",
+     "دائمًا",
+     "أبدًا"
+    ],
+    "answer": 1,
+    "explain": "always = ١٠٠٪."
+   },
+   {
+    "q": "never معناها إيه؟",
+    "choices": [
+     "دائمًا",
+     "غالبًا",
+     "أبدًا"
+    ],
+    "answer": 2,
+    "explain": "never = ٠٪."
+   },
+   {
+    "q": "ظرف التكرار بيتحط فين؟",
+    "choices": [
+     "قبل الفعل الأساسي وبعد فعل الكون",
+     "آخر الجملة دايمًا",
+     "أول الجملة بس"
+    ],
+    "answer": 0,
+    "explain": "الترتيب: قبل الفعل الأساسي وبعد be."
+   },
+   {
+    "q": "«She sometimes cooks fish» معناها إيه؟",
+    "choices": [
+     "هي مش بتطبخ سمك",
+     "هي أحيانًا بتطبخ سمك",
+     "هي دايمًا بتطبخ سمك"
+    ],
+    "answer": 1,
+    "explain": "sometimes = أحيانًا."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english5-healthy-body",
+  "title": "My Healthy Body — جسمي الصحي",
+  "level": "lesson",
+  "subject": "English",
+  "grade": "الصف الخامس الابتدائي",
+  "questions": [
+   {
+    "q": "بنستخدم a ولا an قبل «organ»؟",
+    "choices": [
+     "an",
+     "a",
+     "الاتنين"
+    ],
+    "answer": 0,
+    "explain": "organ بيبدأ بحرف متحرك."
+   },
+   {
+    "q": "ليه بنقول an hour؟",
+    "choices": [
+     "لأنها جمع",
+     "لأن الـ h مش منطوقة",
+     "لأنها كلمة طويلة"
+    ],
+    "answer": 1,
+    "explain": "الصوت بيبدأ بحرف متحرك."
+   },
+   {
+    "q": "some بتستخدم فين؟",
+    "choices": [
+     "في النفي بس",
+     "في السؤال بس",
+     "في المثبت"
+    ],
+    "answer": 2,
+    "explain": "some في المثبت والعرض المؤدب."
+   },
+   {
+    "q": "any بتستخدم فين؟",
+    "choices": [
+     "في النفي والسؤال",
+     "في المثبت بس",
+     "مش بتستخدم"
+    ],
+    "answer": 0,
+    "explain": "any في النفي والسؤال."
+   },
+   {
+    "q": "كلمة lungs معناها إيه؟",
+    "choices": [
+     "دم",
+     "رئتان",
+     "عضلات"
+    ],
+    "answer": 1,
+    "explain": "lungs = رئتان."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english5-when-nature-changes",
+  "title": "When Nature Changes — لما الطبيعة تتغير",
+  "level": "lesson",
+  "subject": "English",
+  "grade": "الصف الخامس الابتدائي",
+  "questions": [
+   {
+    "q": "النفي في الماضي البسيط بيكون بإيه؟",
+    "choices": [
+     "didn't + الفعل الأصلي",
+     "don't + الفعل",
+     "not + الفعل"
+    ],
+    "answer": 0,
+    "explain": "didn't مع الفعل الأصلي."
+   },
+   {
+    "q": "السؤال في الماضي البسيط بيبدأ بإيه؟",
+    "choices": [
+     "Does",
+     "Did",
+     "Do"
+    ],
+    "answer": 1,
+    "explain": "Did + الفاعل + الفعل الأصلي."
+   },
+   {
+    "q": "ماضي go إيه؟",
+    "choices": [
+     "goed",
+     "gone",
+     "went"
+    ],
+    "answer": 2,
+    "explain": "go → went فعل شاذ."
+   },
+   {
+    "q": "كلمة drought معناها إيه؟",
+    "choices": [
+     "جفاف",
+     "فيضان",
+     "عاصفة"
+    ],
+    "answer": 0,
+    "explain": "drought = جفاف."
+   },
+   {
+    "q": "«Where did the flood go?» بتسأل عن إيه؟",
+    "choices": [
+     "السبب",
+     "المكان",
+     "الوقت"
+    ],
+    "answer": 1,
+    "explain": "Where = المكان."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english5-my-community",
+  "title": "My Community — مجتمعي (الصف الخامس)",
+  "level": "lesson",
+  "subject": "English",
+  "grade": "الصف الخامس الابتدائي",
+  "questions": [
+   {
+    "q": "بنستخدم at مع إيه؟",
+    "choices": [
+     "الساعة والأوقات المحددة",
+     "الشهور",
+     "السنين"
+    ],
+    "answer": 0,
+    "explain": "at 7 o'clock, at noon."
+   },
+   {
+    "q": "بنستخدم on مع إيه؟",
+    "choices": [
+     "الفصل",
+     "اليوم والتاريخ",
+     "الساعة"
+    ],
+    "answer": 1,
+    "explain": "on Monday, on 5 May."
+   },
+   {
+    "q": "بنستخدم in مع إيه؟",
+    "choices": [
+     "الساعة بس",
+     "اليوم بس",
+     "الشهر والسنة والفصل"
+    ],
+    "answer": 2,
+    "explain": "in July, in 2026, in winter."
+   },
+   {
+    "q": "إيه الاستثناء في حروف الجر للزمن؟",
+    "choices": [
+     "at night لكن in the morning",
+     "in night",
+     "on night"
+    ],
+    "answer": 0,
+    "explain": "at night استثناء."
+   },
+   {
+    "q": "كلمة bakery معناها إيه؟",
+    "choices": [
+     "نادي",
+     "مخبز",
+     "مطعم"
+    ],
+    "answer": 1,
+    "explain": "bakery = مخبز."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english5-our-resources",
+  "title": "Our World, Our Resources — عالمنا ومواردنا",
+  "level": "lesson",
+  "subject": "English",
+  "grade": "الصف الخامس الابتدائي",
+  "questions": [
+   {
+    "q": "صيغة المقارنة للصفة القصيرة إيه؟",
+    "choices": [
+     "er + than",
+     "more + الصفة",
+     "est"
+    ],
+    "answer": 0,
+    "explain": "taller than، cheaper than."
+   },
+   {
+    "q": "heavy بتبقى إيه في المقارنة؟",
+    "choices": [
+     "heavyer than",
+     "heavier than",
+     "more heavy than"
+    ],
+    "answer": 1,
+    "explain": "الصفة المنتهية بـ y بتتحول i + er."
+   },
+   {
+    "q": "الصفة الطويلة بتقارن إزاي؟",
+    "choices": [
+     "er + الصفة",
+     "est",
+     "more + الصفة"
+    ],
+    "answer": 2,
+    "explain": "more fertile than."
+   },
+   {
+    "q": "مقارنة good إيه؟",
+    "choices": [
+     "better",
+     "gooder",
+     "more good"
+    ],
+    "answer": 0,
+    "explain": "good → better شاذة."
+   },
+   {
+    "q": "كلمة fertile معناها إيه؟",
+    "choices": [
+     "ثقيل",
+     "خصب",
+     "سميك"
+    ],
+    "answer": 1,
+    "explain": "fertile = خصب."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english5-talking-earth",
+  "title": "The Talking Earth — الأرض اللي بتتكلم",
+  "level": "lesson",
+  "subject": "English",
+  "grade": "الصف الخامس الابتدائي",
+  "questions": [
+   {
+    "q": "السرد الأساسي في القصة بيكون في أنهي زمن؟",
+    "choices": [
+     "الماضي",
+     "المضارع",
+     "المستقبل"
+    ],
+    "answer": 0,
+    "explain": "السرد في الماضي."
+   },
+   {
+    "q": "التعليق والتأمل بيكون في أنهي زمن؟",
+    "choices": [
+     "الأمر",
+     "المضارع",
+     "الماضي"
+    ],
+    "answer": 1,
+    "explain": "التأمل في المضارع."
+   },
+   {
+    "q": "كلمة swamp معناها إيه؟",
+    "choices": [
+     "زورق",
+     "بومة",
+     "مستنقع"
+    ],
+    "answer": 2,
+    "explain": "swamp = مستنقع."
+   },
+   {
+    "q": "«Nature teaches us to listen» معناها إيه؟",
+    "choices": [
+     "الطبيعة بتعلمنا نسمع",
+     "الطبيعة صامتة",
+     "الطبيعة بتتكلم إنجليزي"
+    ],
+    "answer": 0,
+    "explain": "teaches = بتعلّم."
+   },
+   {
+    "q": "لو غيّرت الزمن في النص لازم تعمل إيه؟",
+    "choices": [
+     "متغيّرش حاجة",
+     "تلتزم بيه في كل الجمل",
+     "تغيّره كل جملة"
+    ],
+    "answer": 1,
+    "explain": "الثبات في الزمن."
+   }
+  ]
  }
 ]
