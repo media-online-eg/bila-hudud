@@ -20556,5 +20556,241 @@
     "explain": "can + فعل في المصدر."
    }
   ]
+ },
+ {
+  "lessonSlug": "english-jobs",
+  "title": "Jobs — المهن",
+  "level": "lesson",
+  "subject": "English",
+  "grade": "الصف الرابع الابتدائي",
+  "questions": [
+   {
+    "q": "كلمة nurse معناها إيه؟",
+    "choices": [
+     "ممرض/ة",
+     "مهندس",
+     "شرطي"
+    ],
+    "answer": 0,
+    "explain": "nurse = ممرض/ة."
+   },
+   {
+    "q": "إزاي نسأل عن شغل حد؟",
+    "choices": [
+     "What does he do?",
+     "What is he do?",
+     "What he does?"
+    ],
+    "answer": 0,
+    "explain": "السؤال بـ does."
+   },
+   {
+    "q": "«He is doctor» — الصح إيه؟",
+    "choices": [
+     "He is a doctor",
+     "He is doctor",
+     "He doctor"
+    ],
+    "answer": 0,
+    "explain": "لازم a قبل المهنة في المفرد."
+   },
+   {
+    "q": "«A teacher teaches students» — ليه teaches فيها es؟",
+    "choices": [
+     "الفعل بينتهي بـ ch",
+     "الفاعل جمع",
+     "فعل ماضي"
+    ],
+    "answer": 0,
+    "explain": "الأفعال المنتهية بـ ch بتاخد es."
+   },
+   {
+    "q": "رجل الإطفاء بيعمل إيه؟",
+    "choices": [
+     "بيطفي الحرائق",
+     "بيعالج المرضى",
+     "بيعلّم الطلاب"
+    ],
+    "answer": 0,
+    "explain": "firefighter puts out fires."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english-my-community",
+  "title": "My Community — مجتمعي",
+  "level": "lesson",
+  "subject": "English",
+  "grade": "الصف الرابع الابتدائي",
+  "questions": [
+   {
+    "q": "النفي مع he/she/it بيكون بإيه؟",
+    "choices": [
+     "doesn't + فعل بدون s",
+     "don't + فعل",
+     "not + فعل"
+    ],
+    "answer": 0,
+    "explain": "doesn't مع المفرد الغائب."
+   },
+   {
+    "q": "إزاي نسأل بـ Do عن التطوّع؟",
+    "choices": [
+     "Do you volunteer in your community?",
+     "Does you volunteer?",
+     "You volunteer?"
+    ],
+    "answer": 0,
+    "explain": "مع you بنسأل بـ Do."
+   },
+   {
+    "q": "كلمة neighbor معناها إيه؟",
+    "choices": [
+     "الجار",
+     "الحي",
+     "القمامة"
+    ],
+    "answer": 0,
+    "explain": "neighbor = الجار."
+   },
+   {
+    "q": "«We don't throw trash in the street» معناها إيه؟",
+    "choices": [
+     "إحنا مش بنرمي قمامة في الشارع",
+     "إحنا بنرمي قمامة",
+     "هو مش بيرمي قمامة"
+    ],
+    "answer": 0,
+    "explain": "نفي المضارع البسيط مع We."
+   },
+   {
+    "q": "كلمة solution معناها إيه؟",
+    "choices": [
+     "حل",
+     "مشكلة",
+     "سلة قمامة"
+    ],
+    "answer": 0,
+    "explain": "solution = حل."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english-egypt-homeland",
+  "title": "Egypt, My Homeland — مصر بلدي",
+  "level": "lesson",
+  "subject": "English",
+  "grade": "الصف الرابع الابتدائي",
+  "questions": [
+   {
+    "q": "كلمة Pyramids معناها إيه؟",
+    "choices": [
+     "الأهرامات",
+     "نهر النيل",
+     "برج القاهرة"
+    ],
+    "answer": 0,
+    "explain": "Pyramids = الأهرامات."
+   },
+   {
+    "q": "«next to» معناها إيه؟",
+    "choices": [
+     "جنب",
+     "تحت",
+     "ورا"
+    ],
+    "answer": 0,
+    "explain": "next to = جنب."
+   },
+   {
+    "q": "«between» معناها إيه؟",
+    "choices": [
+     "بين",
+     "فوق",
+     "قريب من"
+    ],
+    "answer": 0,
+    "explain": "between = بين."
+   },
+   {
+    "q": "«The museum is next to the Nile River» معناها إيه؟",
+    "choices": [
+     "المتحف جنب نهر النيل",
+     "المتحف جوه النيل",
+     "المتحف فوق النيل"
+    ],
+    "answer": 0,
+    "explain": "حرف جر المكان next to."
+   },
+   {
+    "q": "كلمة tourists معناها إيه؟",
+    "choices": [
+     "سائحون",
+     "مرشد سياحي",
+     "هدايا"
+    ],
+    "answer": 0,
+    "explain": "tourists = سائحون."
+   }
+  ]
+ },
+ {
+  "lessonSlug": "english-hundred-dresses",
+  "title": "The Hundred Dresses — مية فستان",
+  "level": "lesson",
+  "subject": "English",
+  "grade": "الصف الرابع الابتدائي",
+  "questions": [
+   {
+    "q": "setting في القصة معناه إيه؟",
+    "choices": [
+     "المكان والزمان",
+     "الشخصيات",
+     "الدرس الأخلاقي"
+    ],
+    "answer": 0,
+    "explain": "setting = المكان والزمان."
+   },
+   {
+    "q": "كلمة bullying معناها إيه؟",
+    "choices": [
+     "تنمّر",
+     "مسابقة",
+     "ميدالية"
+    ],
+    "answer": 0,
+    "explain": "bullying = تنمّر."
+   },
+   {
+    "q": "الدرس الأخلاقي في القصة إيه؟",
+    "choices": [
+     "التنمّر بيجرح والتعاطف شجاعة",
+     "المسابقة أهم حاجة",
+     "الفستان الأحلى بيفوز"
+    ],
+    "answer": 0,
+    "explain": "القصة بتعلّم الطيبة والاعتذار."
+   },
+   {
+    "q": "كلمة absent معناها إيه؟",
+    "choices": [
+     "غايب",
+     "فائز",
+     "محبوب"
+    ],
+    "answer": 0,
+    "explain": "absent = غايب."
+   },
+   {
+    "q": "عناصر القصة الأساسية إيه؟",
+    "choices": [
+     "setting وcharacters وevents",
+     "الكلمات بس",
+     "العنوان بس"
+    ],
+    "answer": 0,
+    "explain": "العناصر الثلاثة مع الدرس الأخلاقي."
+   }
+  ]
  }
 ]
