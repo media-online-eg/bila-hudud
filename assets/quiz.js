@@ -1,12 +1,20 @@
 /* اختبر نفسك: اختبار تفاعلي بيقرا من questions-data.json */
 (function () {
-  var state = { mode: 'lesson', set: null, i: 0, right: 0, answered: false };
+  var state = { mode: 'lesson', set: null, i: 0, right: 0, answered: false, query: '' };
   var $ = function (id) { return document.getElementById(id); };
   var DATA = null;
 
   var TITLES = {};
 
+  function initSearch() {
+    var el = $('pickSearch');
+    if (!el) return;
+    el.addEventListener('input', function () { state.query = el.value || ''; renderList(); });
+    el.addEventListener('search', function () { state.query = el.value || ''; renderList(); });
+  }
+
   function load() {
+    initSearch();
     fetch('lessons/lessons-data.json', { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : []; })
       .then(function (list) {
@@ -35,8 +43,16 @@
     var list = setsFor(state.mode);
     var box = $('pickList');
     box.innerHTML = '';
+    var q = (state.query || '').trim();
+    if (q) {
+      list = list.filter(function (s) {
+        var t = (s.title || TITLES[s.lessonSlug] || s.lessonSlug || '') + ' ' +
+          [s.subject, s.grade, s.unit].filter(Boolean).join(' ');
+        return t.indexOf(q) > -1;
+      });
+    }
     if (!list.length) {
-      $('pickInfo').textContent = 'لسه مفيش أسئلة للنوع ده. أول ما تتضاف في بنك الأسئلة هتظهر هنا.';
+      $('pickInfo').textContent = q ? 'مفيش اختبار بالاسم ده. جرّب كلمة تانية.' : 'لسه مفيش أسئلة للنوع ده. أول ما تتضاف في بنك الأسئلة هتظهر هنا.';
       return;
     }
     var total = list.reduce(function (n, s) { return n + s.questions.length; }, 0);
